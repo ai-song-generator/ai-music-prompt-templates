@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "maintained_by": "Songbounce",
+  "genres": [
+    {
+      "id": "pop",
+      "name": "Pop",
+      "bpm_range": "105-128",
+      "moods": ["uplifting", "nostalgic", "bittersweet", "confident"],
+      "vocals": "clear lead vocal, tight stacked harmonies on chorus",
+      "instruments": ["bright synth pads", "punchy kick and clap", "clean muted guitar", "warm sub bass"],
+      "recommended_structure": ["Intro", "Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Pre-Chorus", "Chorus", "Bridge", "Chorus"],
+      "example_prompt": "Upbeat modern pop at 118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with crisp claps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly."
+    },
+    {
+      "id": "rnb-neo-soul",
+      "name": "R&B / Neo-Soul",
+      "bpm_range": "76-92",
+      "moods": ["intimate", "late-night", "warm", "reflective"],
+      "vocals": "close-mic soulful lead, gentle falsetto ad-libs, subtle backing swells",
+      "instruments": ["Rhodes electric piano", "deep rounded bassline", "laid-back swung snare", "soft vinyl crackle"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Bridge", "Outro"],
+      "example_prompt": "Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with light harmonies on the chorus. Leave space between phrases."
+    },
+    {
+      "id": "kpop-synth-pop",
+      "name": "K-Pop / Synth-Pop",
+      "bpm_range": "116-134",
+      "moods": ["energetic", "glossy", "bold", "electric"],
+      "vocals": "crisp melodic lead, rhythmic talk-sing bridge, unison chorus chant",
+      "instruments": ["arpeggiated analog synths", "driving four-on-the-floor kick", "metallic percussion", "wide brass stabs"],
+      "recommended_structure": ["Intro", "Verse 1", "Pre-Chorus", "Chorus", "Rap Break", "Pre-Chorus", "Chorus", "Bridge", "Final Chorus"],
+      "example_prompt": "Glossy synth-pop track at 126 BPM. Arpeggiated neon synths, tight electronic drums, punchy bass drop into a high-energy chorus with crisp layered vocals and a short rhythmic break."
+    },
+    {
+      "id": "acoustic-folk",
+      "name": "Acoustic Folk",
+      "bpm_range": "82-104",
+      "moods": ["gentle", "autumnal", "earnest", "storytelling"],
+      "vocals": "natural unadorned voice, soft double-track harmony on the last chorus",
+      "instruments": ["fingerpicked acoustic guitar", "subtle upright bass", "brushed shaker", "light cello swell"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Bridge", "Final Chorus", "Outro"],
+      "example_prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse two, and an honest close vocal with soft harmony on the final chorus."
+    },
+    {
+      "id": "hip-hop-boom-bap",
+      "name": "Hip-Hop / Boom Bap",
+      "bpm_range": "86-96",
+      "moods": ["grounded", "witty", "gritty", "confident"],
+      "vocals": "rhythmic articulated rap flow, clear breath pauses every four bars",
+      "instruments": ["dusty chopped piano loop", "punchy boom bap kick and snare", "warm upright bass", "vinyl texture"],
+      "recommended_structure": ["Intro", "Verse 1", "Hook", "Verse 2", "Hook", "Outro"],
+      "example_prompt": "Classic boom bap hip-hop at 90 BPM. Dusty jazzy piano loop, heavy crisp snare, deep bassline, and clear storytelling rap vocals with room to breathe between bars."
+    },
+    {
+      "id": "country-pop",
+      "name": "Country Pop",
+      "bpm_range": "96-116",
+      "moods": ["road-trip", "warm", "hopeful", "nostalgic"],
+      "vocals": "storytelling lead vocal with light twang, anthemic group harmony in chorus",
+      "instruments": ["strummed acoustic guitar", "pedal steel accents", "steady live drums", "clean twangy electric guitar"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Bridge", "Guitar Solo", "Chorus"],
+      "example_prompt": "Sunset country pop at 106 BPM. Open acoustic strumming, subtle pedal steel fills, driving live snare, and a warm storytelling vocal that opens up into a wide sing-along chorus."
+    },
+    {
+      "id": "indie-rock",
+      "name": "Indie Rock",
+      "bpm_range": "118-140",
+      "moods": ["driving", "wistful", "youthful", "restless"],
+      "vocals": "slightly raw conversational lead, soaring octave chorus vocal",
+      "instruments": ["jangly reverbed guitars", "melodic pick-played bass", "energetic live drum kit", "subtle tambourine"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Bridge", "Instrumental Break", "Final Chorus"],
+      "example_prompt": "Driving indie rock at 128 BPM. Bright reverbed guitars, melodic bassline, live punchy drums, and a candid vocal that starts intimate in the verse and opens up across a wide guitar chorus."
+    },
+    {
+      "id": "lofi-instrumental",
+      "name": "Lo-Fi Instrumental",
+      "bpm_range": "68-82",
+      "moods": ["calm", "focused", "cozy", "rainy"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["mellow jazz guitar chords", "soft dusty Rhodes", "relaxed low-passed drums", "gentle rain ambience"],
+      "recommended_structure": ["Intro", "Loop A", "Loop B", "Break", "Loop A", "Outro"],
+      "example_prompt": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar melody, warm low-passed boom bap drums, and light tape hiss."
+    }
+  ]
+}
