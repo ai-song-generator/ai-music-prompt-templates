@@ -380,8 +380,8 @@ def words(text):
 # words such as 伴奏 standalone because a vocal arrangement can have 钢琴伴奏.
 _VOICE_QUERY = re.compile(
     r"(?P<instrumental>\b(?:instrumentals?|instrumentales|(?:(?:with )?no|without) (?:vocals?|singing)|"
-    r"sin (?:voz|voces|letra)|伴奏)\b|"
-    r"纯音乐|純音樂|纯器乐|純器樂|纯乐器|器乐|器樂|(?:无|没有)人声|(?:無|沒有)人聲|"
+    r"sin (?:voz|voces|letra)|vocal free|伴奏)\b|"
+    r"纯音乐|純音樂|纯器乐|純器樂|纯乐器|器乐|器樂|(?:无|没有|不要|不带)人声|(?:無|沒有|不要|不帶)人聲|"
     r"インストゥルメンタル|インスト曲|インスト|ボーカルなし|歌なし)"
     r"|(?P<vocal>\b(?:(?:with )?vocals?|con (?:voz|voces))\b|"
     r"有歌声|有唱|有声|有?人声|有?人聲|ボーカルあり|ボーカル|歌あり|歌もの)"

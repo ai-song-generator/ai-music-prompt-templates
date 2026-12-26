@@ -57,6 +57,20 @@ class SearchIntentTests(unittest.TestCase):
                 with self.subTest(term=term):
                     self.assertEqual([row["id"] for row in self.results(term)], expected)
 
+    def test_vocal_free_aliases_select_instrumentals(self):
+        expected = {row["id"] for row in self.results("without vocals")}
+        self.assertTrue(expected)
+        for term in ("vocal-free", "vocal free", "不要人声", "不带人声"):
+            for voice in (None, "instrumental"):
+                with self.subTest(term=term, voice=voice):
+                    self.assertEqual({row["id"] for row in self.results(term, voice=voice)}, expected)
+
+        self.assertEqual(
+            {row["id"] for row in self.results("vocal-free piano")},
+            {row["id"] for row in self.results("piano without vocals")},
+        )
+        self.assertEqual(catalog.query_parts("vocal freedom"), (["freedom"], {"vocal"}))
+
     def test_combined_voice_and_topic(self):
         expected = self.results("piano", voice="instrumental")
         self.assertTrue(expected)
@@ -135,11 +149,11 @@ class SearchIntentTests(unittest.TestCase):
                 self.assertEqual(json.loads(result.stdout)[0]["id"], expected)
 
     def test_suggestions_stay_out_of_json(self):
-        result = self.run_cli("--query", "instrumental", "--voice", "vocal")
+        result = self.run_cli("--query", "vocal-free", "--voice", "vocal")
         self.assertEqual(result.returncode, 1)
         self.assertIn("--voice", result.stderr)
         self.assertFalse(result.stdout)
-        result = self.run_cli("--query", "instrumental", "--voice", "vocal", "--format", "json")
+        result = self.run_cli("--query", "vocal-free", "--voice", "vocal", "--format", "json")
         self.assertEqual(result.returncode, 0)
         self.assertEqual(result.stdout, "[]\n")
         self.assertFalse(result.stderr)
