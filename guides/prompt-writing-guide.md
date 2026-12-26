@@ -1,6 +1,6 @@
 # Turn a brief into a music prompt
 
-Start with an [example](../examples/try.md) that fits the job. Read its first sentence on its own. It gives you a style and a tempo. The rest of the prompt answers three practical questions.
+Start with an [example](../examples/try.md) that fits the job. Read the Before brief and decide what the listener should notice. Then use the After prompt to answer three practical questions.
 
 ## What holds the pulse?
 
@@ -15,6 +15,12 @@ For an instrumental, name the lead instrument and enable **Instrumental** where 
 ## Where does the energy change?
 
 Choose one transition. In Pop, the rising synth leads into the chorus. In Indie Rock, the conversational verse opens into wider guitars. Change one of those cues while keeping the other details fixed. This makes it easier to describe what you want to hear differently.
+
+## Try the edit
+
+Start with the podcast brief. The host needs to be heard, so the trumpet has a short opening call. For a host who speaks immediately, replace that call with a brushed snare pickup. Keep the bass and tempo fixed. Read the introduction aloud and mark where the first pause falls. That pause is a place to bring the horn back.
+
+For a more controlled comparison, see the [planned listening pairs](listening.md).
 
 ## How to read the catalog
 

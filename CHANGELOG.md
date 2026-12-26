@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.1.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.1.0)
+
+- Added eight briefs for a podcast, documentary, game, sports replay, wedding, dance class, farewell duet and night ride. The [download](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.1.0/genres-v1.1.0.json) keeps the v1.0.0 schema, original rows and IDs. All eight original draft URLs are unchanged.
+- Added offline search by BPM range, mood, instrument, voice, use case or exact ID. Export full prompts, draft URLs or JSON with editor settings.
+- Replaced opening-sentence excerpts with original creative briefs. [Editorial notes](examples/edits.json) now specify voice and draft settings explicitly.
+- Added [four untested listening plans](guides/listening.md), schema checks and compatibility tests for published links. No audio or listening results accompany this release.
+
 ## [v1.0.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.0.0)
 
 First versioned release of the eight existing Songbounce prompts.

@@ -22,5 +22,11 @@ jobs:
         with:
           python-version: "3.13"
       - run: "python -m pip install --only-binary=:all: --require-hashes -r requirements-dev.txt"
-      - run: python catalog.py
-      - run: python -m unittest discover -s tests -v
+      - name: Check catalog, draft URLs, listening plans and generated pages
+        run: python -B catalog.py
+      - name: Verify offline search and JSON export
+        run: |
+          python -I -B catalog.py find --voice instrumental --format json | python -c 'import json, sys; rows = json.load(sys.stdin); assert rows and all(row["draft"]["instrumental"] == "true" for row in rows)'
+          python -I -B catalog.py find --voice vocal --format copy
+      - name: Verify all schemas, release compatibility and CLI behavior
+        run: python -B -m unittest discover -s tests -v
