@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | `voice-switch` | Keep the same 84 BPM neo-soul brief and switch Instrumental from off to on. Both sides omit a lead direction to avoid contradicting the switch. | At the first hook, identify the lead and any sung words or wordless voice. An unvoiced A makes the vocal comparison inconclusive. |
 | `reading-pace` | Keep the lo-fi arrangement and change 74 BPM to 82 BPM. | Tap the pulse for 16 beats. Log the measured tempo and whether you followed the guitar or drums first. |
-| `shaker-entry` | Move the acoustic shaker from verse one to verse two. | Mark the shaker entrance and the start of verse two. Count the offset in beats. |
+| `shaker-entry` | Move the acoustic shaker from verse two to verse one. | Mark the shaker entrance and the start of verse two. Count the offset in beats. |
 | `chorus-detail` | Add one sentence asking for a sparse pop verse. Keep Styles and every other word fixed. | Count parts at the end of verse one and the start of the chorus. Note the first claps and harmonies. |
 
 ## Run a pair

@@ -11,7 +11,7 @@ from io import StringIO
 from pathlib import Path
 from urllib.parse import urlencode
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 ROOT = Path(__file__).resolve().parent
 EDITOR = "https://songbounce.com/ai-music-generator"
 LIMITS = {"style": 100, "title": 30, "prompt": 200}
@@ -61,7 +61,7 @@ def check_fields(fields, key):
             raise ValueError(f"{key}: {field} exceeds {LIMITS[field]} UTF-16 code units")
 
 
-def draft_fields(row, note=None):
+def draft_fields(row, note=None, *, variation="a"):
     key = row["id"]
     if not isinstance(key, str) or not ID.fullmatch(key):
         raise ValueError(f"Invalid template ID: {key}")
@@ -78,19 +78,23 @@ def draft_fields(row, note=None):
             fields[field] = draft[field]
     if note["voice"] == "instrumental":
         fields["instrumental"] = "true"
-    idea = draft.get("prompt", row["example_prompt"])
+    if variation not in ("a", "b"):
+        raise ValueError(f"{key}: choose variation a or b")
+    if variation == "b" and "variation" not in note:
+        raise ValueError(f"{key}: no B idea is available")
+    idea = note["variation"] if variation == "b" else draft.get("prompt", row["example_prompt"])
     check_fields({"prompt": idea}, key)
     return {**fields, "prompt": idea}
 
 
-def draft_url(row, note=None):
-    fields = draft_fields(row, note)
+def draft_url(row, note=None, *, variation="a"):
+    fields = draft_fields(row, note, variation=variation)
     campaign = urlencode(
         {
             "utm_source": "github",
             "utm_medium": "referral",
             "utm_campaign": "open_tools",
-            "utm_content": "prompt_" + row["id"],
+            "utm_content": "prompt_" + row["id"] + ("_b" if variation == "b" else ""),
         }
     )
     return f"{EDITOR}?{campaign}#draft?{urlencode(fields)}"
@@ -249,6 +253,8 @@ def validate_plans(data, edits, plans):
                 valid = (
                     valid
                     and tempo(row, left) == tempo(row, right)
+                    and left == draft["prompt"]
+                    and right == edits[row["id"]].get("variation")
                     and len(x) == len(y)
                     and sum(i != j for i, j in zip(x, y)) == 1
                 )
@@ -291,22 +297,25 @@ def examples(rows, edits):
     lines = [
         "# Editable music prompts",
         "",
-        "Choose a title to compare two written ideas, or open the original draft in Songbounce. "
+        "Choose a title to compare the writing, or open A or B in the Songbounce editor. "
         "Each B idea keeps the tempo and editor settings of A. No audio results are implied.",
         "",
         "Each code block copies one editor field. Leave omitted fields empty. "
         "Opening a draft never generates audio. Check credits before generating and keep private lyrics out of links.",
         "",
-        "| Compare | Use case | Voice | BPM (range) | Draft A |",
+        "| Compare | Use case | Voice | BPM (range) | Open draft |",
         "| --- | --- | --- | ---: | --- |",
     ]
     for row in rows:
         key, name = row["id"], row["name"]
         note = edits[key]
         span = row["bpm_range"].replace("-", "–")
+        links = f"[A]({draft_url(row, note)})"
+        if "variation" in note:
+            links += f" · [B]({draft_url(row, note, variation='b')})"
         lines.append(
             f"| [{name}](#template-{key}) | {note['use']} | {note['voice'].title()} "
-            f"| {tempo(row)} ({span}) | [Open {name} example]({draft_url(row, note)}) |"
+            f"| {tempo(row)} ({span}) | {links} |"
         )
     for row in rows:
         key = row["id"]
@@ -350,19 +359,74 @@ def examples(rows, edits):
     return "\n".join(lines) + "\n"
 
 
+# Split script boundaries such as "勉強用BGM" while keeping Latin words intact.
+_CJK = "々ぁ-ゖゝ-ゟァ-ヺー-ヿ㐀-鿿"
+_WORDS = re.compile(rf"[{_CJK}]+|[^\W_{_CJK}]+")
+_CJK_WORD = re.compile(rf"[{_CJK}]+")
+
+
+def fold(text):
+    """Fold width, case and Latin accents. Keep Japanese voicing marks."""
+    decomposed = unicodedata.normalize("NFKD", text.casefold())
+    return unicodedata.normalize("NFC", re.sub(r"[\u0300-\u036f]", "", decomposed))
+
+
 def words(text):
     """Use whole words so a query for rap does not match 'wrap'."""
-    text = unicodedata.normalize("NFKD", text.casefold())
-    text = "".join(c for c in text if not unicodedata.combining(c))
-    return re.findall(r"[^\W_]+", text)
+    return _WORDS.findall(fold(text))
 
 
-def relevance(row, note, query):
+# Match longer phrases first so "no vocals" selects instrumentals. Keep ambiguous
+# words such as 伴奏 standalone because a vocal arrangement can have 钢琴伴奏.
+_VOICE_QUERY = re.compile(
+    r"(?P<instrumental>\b(?:instrumentals?|instrumentales|(?:(?:with )?no|without) (?:vocals?|singing)|"
+    r"sin (?:voz|voces|letra)|伴奏)\b|"
+    r"纯音乐|純音樂|纯器乐|純器樂|纯乐器|器乐|器樂|(?:无|没有)人声|(?:無|沒有)人聲|"
+    r"インストゥルメンタル|インスト曲|インスト|ボーカルなし|歌なし)"
+    r"|(?P<vocal>\b(?:(?:with )?vocals?|con (?:voz|voces))\b|"
+    r"有歌声|有唱|有声|有?人声|有?人聲|ボーカルあり|ボーカル|歌あり|歌もの)"
+)
+
+
+def query_parts(text):
+    """Extract explicit voice choices and keep the other terms for ranking."""
+    voices = set()
+
+    def take_voice(match):
+        voices.add(match.lastgroup)
+        return " "
+
+    terms = " ".join(words(text))
+    return _VOICE_QUERY.sub(take_voice, terms).split(), voices
+
+
+def matches_compound(term, weights):
+    """A CJK query may join alias fragments without spaces, e.g. 婚礼小提琴."""
+    if len(term) < 2 or not _CJK_WORD.fullmatch(term):
+        return False
+    # Require a complete cover by contiguous chunks of at least two characters.
+    # This avoids matching a stray character from each of several unrelated tags.
+    aliases = [word for word in weights if _CJK_WORD.fullmatch(word)]
+    reachable = {0}
+    for start in range(len(term) - 1):
+        if start in reachable:
+            for word in aliases:
+                for end in range(start + 2, min(len(term), start + len(word)) + 1):
+                    if term[start:end] not in word:
+                        break
+                    reachable.add(end)
+    return len(term) in reachable
+
+
+def relevance(row, note, query, *, original=None):
     """All query terms must match. Prefer names over scene descriptions."""
     if not query:
         return 1
-    names = [words(value) for value in [row["id"], row["name"], *note.get("aliases", [])]]
-    if any("".join(query) == "".join(name) for name in names):
+    names = {"".join(words(value)) for value in (row["id"], row["name"], *note.get("aliases", []))}
+    # An alias such as "bajo vocal" should still outrank an incidental hit for "bajo".
+    if original in names:
+        return 1001
+    if "".join(query) in names:
         return 1000
     fields = [
         (1, [row["vocals"], row["example_prompt"], note["before"], *row["recommended_structure"]]),
@@ -371,7 +435,15 @@ def relevance(row, note, query):
         (8, [row["id"], row["name"]]),
     ]
     weights = {w: weight for weight, values in fields for value in values for w in words(value)}
-    return sum(weights[w] for w in set(query)) if all(w in weights for w in query) else 0
+    score = 0
+    for term in set(query):
+        if term in weights:
+            score += weights[term]
+        elif matches_compound(term, weights):
+            score += 2
+        else:
+            return 0
+    return score
 
 
 def similarity(row, note, reference, other):
@@ -400,13 +472,19 @@ def matches(row, note, args):
         (args.instrument, row["instruments"]),
         (args.use, [note["use"]]),
     ):
-        if query and not any(query.casefold() in value.casefold() for value in values):
+        if query and not any(fold(query) in fold(value) for value in values):
             return False
     return True
 
 
 def no_hits(rows, edits, args):
     term = args.id or args.similar_to or args.query or args.instrument or args.mood or args.use
+    if args.query:
+        _, voices = query_parts(args.query)
+        if len(voices) > 1 or (voices and args.voice and args.voice not in voices):
+            return "Conflicting voice filters. Choose --voice vocal or --voice instrumental."
+    if term and not (args.query or args.id or args.similar_to) and not term.isascii():
+        return "No matches. Try --query with a translated keyword instead of a field filter."
     if term:
         choices = {row["id"]: row["id"] for row in rows}
         if not (args.id or args.similar_to):
@@ -418,30 +496,33 @@ def no_hits(rows, edits, args):
                     *row["moods"],
                     *row["instruments"],
                 ):
-                    choices.setdefault(value.casefold(), key)
-        options = get_close_matches(term.casefold(), choices, n=4, cutoff=0.55)
+                    choices.setdefault(fold(value), key)
+        options = get_close_matches(fold(term), choices, n=4, cutoff=0.55)
         ids = list(dict.fromkeys(choices[o] for o in options))
         if ids:
             return "No matches. Try an ID on its own: " + ", ".join(ids[:3])
-    return "No matches. Try a wider BPM range or fewer filters."
+    if args.bpm is not None:
+        return "No matches. Try another tempo or omit --bpm."
+    return "No matches. Try one keyword such as --query piano or a category such as --voice vocal."
 
 
 def find(rows, edits, args):
-    query = words(args.query or "")
-    if args.query is not None and not query:
+    query, voices = query_parts(args.query or "")
+    if args.query is not None and not query and not voices:
         raise ValueError("Enter at least one word or number for --query.")
+    original = "".join(words(args.query)) if voices and query else None
     reference = next((r for r in rows if r["id"] == args.similar_to), None)
     if args.similar_to and not reference:
         raise ValueError(no_hits(rows, edits, args))
     scores = []
     for row in rows:
         note = edits[row["id"]]
-        if not matches(row, note, args):
+        if (voices and voices != {note["voice"]}) or not matches(row, note, args):
             continue
         score = (
             similarity(row, note, reference, edits[reference["id"]])
             if reference
-            else relevance(row, note, query)
+            else relevance(row, note, query, original=original)
         )
         if score:
             scores.append((score, row))
@@ -483,12 +564,12 @@ def find(rows, edits, args):
         if args.format == "copy":
             print(alternate or row["example_prompt"])
         elif args.format == "url":
-            print(draft_url(row, note))
+            print(draft_url(row, note, variation=args.variation or "a"))
         elif args.format == "editor":
-            fields = draft_fields(row, note)
+            fields = draft_fields(row, note, variation=args.variation or "a")
             if len(hits) > 1:
                 print(f"--- {row['id']} ---")
-            print(f"Idea: {alternate or fields['prompt']}")
+            print(f"Idea: {fields['prompt']}")
             print(f"Styles: {fields.get('style', '')}")
             print(f"Title: {fields.get('title', '')}")
             print(f"Instrumental: {'on' if 'instrumental' in fields else 'off'}")
@@ -629,7 +710,10 @@ def main():
     selector = search.add_mutually_exclusive_group()
     selector.add_argument("--id", type=nonempty, help="exact template ID")
     search.add_argument(
-        "--query", type=nonempty, help="all words across names, aliases, tags, uses and prompts"
+        "--query",
+        type=nonempty,
+        help="all words across fields, including English, Chinese, Japanese and Spanish aliases. "
+        "Voice terms such as instrumental or no vocals select a category.",
     )
     selector.add_argument("--similar-to", type=nonempty, metavar="ID", help="up to three related templates")
     search.add_argument("--voice", choices=VOICES)
@@ -637,7 +721,7 @@ def main():
     search.add_argument("--mood", type=nonempty, help="partial mood tag")
     search.add_argument("--instrument", type=nonempty, help="part of an instrument name")
     search.add_argument("--use", type=nonempty, help="part of a use case")
-    search.add_argument("--variation", choices=["a", "b"], help="choose A or B for copy or editor")
+    search.add_argument("--variation", choices=["a", "b"], help="choose A or B for copy, editor or url")
     search.add_argument(
         "--format",
         choices=["list", "copy", "json", "url", "editor", "outline"],
@@ -655,8 +739,8 @@ def main():
                 parser.error("find requires a positive tempo if supplied and cannot use --write or --check")
             if args.similar_to and args.query:
                 parser.error("choose either --similar-to or --query")
-            if args.variation and args.format not in {"copy", "editor"}:
-                parser.error("--variation needs --format copy or --format editor")
+            if args.variation and args.format not in {"copy", "editor", "url"}:
+                parser.error("--variation needs --format copy, editor or url")
             return find(rows, edits, args)
         plans = load("examples/listening.json")
         validate_plans(data, edits, plans)

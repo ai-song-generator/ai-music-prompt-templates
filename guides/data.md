@@ -41,7 +41,7 @@ The podcast jazz example falls within the range. Its original idea stays at 88 B
 
 ## Prepare a B idea
 
-Run this Python example from the repository root. The original public URL always opens A. Paste the changed idea into the editor yourself to try B.
+Run this Python example from the repository root. The exported `url` field stays on A. To open B directly, use [the catalog](../examples/try.md) or print its link with `python3 catalog.py find --id acoustic-folk --variation b --format url`.
 
 ```python
 import json
@@ -54,7 +54,7 @@ if "variation" in folk:
     print(second["prompt"])
 ```
 
-For a direct CLI equivalent, use `python3 catalog.py find --id acoustic-folk --format editor --variation b`. The variation is an editing suggestion. [Listening plans](listening.md) describe separately defined comparisons, with no recorded results.
+To print the same editor fields from the CLI, use `python3 catalog.py find --id acoustic-folk --format editor --variation b`. The variation is an editing suggestion. [Listening plans](listening.md) describe separately defined comparisons, with no recorded results.
 
 ## Preserve types and compatibility
 

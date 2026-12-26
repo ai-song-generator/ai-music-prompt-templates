@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.3.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.3.0)
+
+- Search 40 English briefs with 700 additional Chinese, Japanese and Spanish aliases. Instrumental queries filter by the vocal setting, even when a vocal brief mentions instruments.
+- Open either idea from [the catalog](examples/try.md) or print a B link with `--variation b --format url`. All 40 original A links and the exported `url` field keep their meaning.
+- Align the shaker listening plan with the acoustic folk example. A enters in verse two and B in verse one. Match previous notes by verse number.
+- Allow manual macOS retries on alternate images while keeping automatic branch checks.
+
 ## [v1.2.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.2.0)
 
 - Expand to 40 original briefs, each with a second idea, a rationale and a troubleshooting step. Keep all 16 earlier rows and draft URLs.
