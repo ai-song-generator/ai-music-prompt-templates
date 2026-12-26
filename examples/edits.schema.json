@@ -13,6 +13,15 @@
         "use": { "$ref": "#/definitions/text" },
         "before": { "$ref": "#/definitions/text" },
         "edit": { "$ref": "#/definitions/text" },
+        "aliases": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/text" },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "variation": { "type": "string", "pattern": "\\b[1-9][0-9]* BPM\\b", "maxLength": 200 },
+        "why": { "$ref": "#/definitions/text" },
+        "fix": { "$ref": "#/definitions/text" },
         "voice": { "enum": ["vocal", "instrumental"] },
         "featured": { "type": "boolean" },
         "draft": {

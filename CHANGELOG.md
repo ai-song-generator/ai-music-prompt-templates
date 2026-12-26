@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.2.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.2.0)
+
+- Expand to 40 original briefs, each with a second idea, a rationale and a troubleshooting step. Keep all 16 earlier rows and draft URLs.
+- Search across fields and aliases, suggest related briefs and export editor fields or a vocal section outline.
+- Ship a [combined JSON document and schema, CSV and JSONL](guides/data.md) alongside the original genre format. Preserve the existing `find --format json` output.
+- Walk through [three production decisions](guides/workshop.md). Add Chinese, Japanese and Spanish guides. Listening plans remain untested.
+
 ## [v1.1.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.1.0)
 
 - Added eight briefs for a podcast, documentary, game, sports replay, wedding, dance class, farewell duet and night ride. The [download](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.1.0/genres-v1.1.0.json) keeps the v1.0.0 schema, original rows and IDs. All eight original draft URLs are unchanged.
