@@ -1,23 +1,23 @@
-# Prompt Writing Guide for AI Music
+# Turn a brief into a music prompt
 
-Short, concrete prompts produce cleaner arrangements than long lists of adjectives.
+Start with an [example](../examples/try.md) that fits the job. Read its first sentence on its own. It gives you a style and a tempo. The rest of the prompt answers three practical questions.
 
-## 1. Use a 4-Part Prompt Formula
+## What holds the pulse?
 
-1. **Genre + Tempo**: Anchor the groove first (e.g., `late-night neo-soul at 84 BPM`).
-2. **Core Instruments**: Name 2–4 specific sounds instead of generic praise (`warm Rhodes, soft brushed snare, rounded bass`).
-3. **Vocal Delivery**: Describe placement and tone (`close-mic lead vocal, light harmonies on the chorus`).
-4. **Dynamic Shift**: Tell the arrangement how to move (`sparse verse opening into a wide chorus`).
+Pick one sound you could tap along to. In the boom bap example, a repeated piano figure and a crisp snare leave room for the rapper to pause. In the acoustic folk example, a shaker waits until the second verse. The tempo can stay steady while the texture changes.
 
-## 2. Show a Concrete Scene in Lyrics
+## Who carries the melody?
 
-Replace abstract statements with a single physical detail:
+For a vocal track, decide how close the singer should sound and when another voice should join in. Compare the light chorus harmonies in R&B with the final-chorus harmony in acoustic folk.
 
-- **Generic**: `I miss you every morning.`
-- **Concrete**: `Your chipped blue cup is still beside the sink.`
+For an instrumental, name the lead instrument and enable **Instrumental** where available. In the Lo-Fi example, a muted guitar carries the tune while the electric piano supplies the chords. The two loops give you contrasting sections without a sung hook.
 
-## 3. Common Mistakes to Avoid
+## Where does the energy change?
 
-- **Overloading genres**: Combining five unrelated genres usually creates muddy percussion and unstable vocals.
-- **Forgetting breathing room**: Rap and fast pop lines need fewer syllables per line than written poetry. Read the verse aloud against a steady tap before generating audio.
-- **Mixing instrumental & vocal cues**: If you want an instrumental track, state `Instrumental only, no vocals` explicitly and leave out lyric sections.
+Choose one transition. In Pop, the rising synth leads into the chorus. In Indie Rock, the conversational verse opens into wider guitars. Change one of those cues while keeping the other details fixed. This makes it easier to describe what you want to hear differently.
+
+## How to read the catalog
+
+Songbounce selected a working tempo range, a palette of sounds and one possible section order for each brief. Treat the ranges as suggestions. A slower cover or a faster arrangement can still fit the style. The examples compare text edits and make no claim about how closely a particular generator will follow the prompt.
+
+Each draft opens in idea mode. The detailed section order stays in the [catalog](../templates/genres.json). If the structure matters to your song, use it to label the sections in your own lyrics. Paste private words directly into the editor and keep them out of public links and issues.

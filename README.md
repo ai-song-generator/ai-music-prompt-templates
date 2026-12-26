@@ -1,27 +1,37 @@
 # AI Music Prompt Templates
 
-Structured, open-source prompt templates, genre metadata, and songwriting frameworks for AI music creation. Maintained by [Songbounce](https://songbounce.com/).
+Eight editable music prompts by Songbounce. Pick a tempo, choose who carries the melody and decide where the arrangement changes.
 
-These templates work across modern text-to-song and lyrics-to-music workflows. They focus on concrete musical attributes—tempo, vocal delivery, instrumentation, and song structure—rather than vague buzzwords.
+**[Compare all eight prompts](examples/try.md)** · [Download the v1.0.0 JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.0.0/genres-v1.0.0.json) · [Writing guide](guides/prompt-writing-guide.md)
 
-## Contents
+<!-- example:start -->
+## R&B / Neo-Soul at 84 BPM
 
-- [`templates/genres.json`](./templates/genres.json) — Machine-readable templates for 8 genres (Pop, R&B / Neo-Soul, K-Pop / Synth-Pop, Acoustic Folk, Hip-Hop / Boom Bap, Country Pop, Indie Rock, and Lo-Fi Instrumental).
-- [`guides/prompt-writing-guide.md`](./guides/prompt-writing-guide.md) — Practical guide to turning a short scene or mood into a singable prompt.
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md) — How to submit a new genre template or refine an existing prompt.
+> Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with light harmonies on the chorus. Leave space between phrases.
 
-## Quick Example (R&B / Neo-Soul)
+**Structure**: `Intro → Verse 1 → Chorus → Verse 2 → Chorus → Bridge → Outro`
 
-- **BPM Range**: 76–92
-- **Structure**: `Intro - Verse 1 - Pre-Chorus - Chorus - Verse 2 - Chorus - Outro`
-- **Prompt**:
-  > Late-night contemporary R&B at 84 BPM. Warm electric piano chords, soft brushed snare, deep rounded bassline, and an intimate lead vocal with light harmonies in the chorus. Leave a beat of silence after the hook line.
+[Open this draft in Songbounce](https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_rnb-neo-soul#draft?mode=idea&prompt=Late-night+neo-soul+at+84+BPM.+Warm+electric+piano+chords%2C+laid-back+pocket+drums%2C+rounded+bassline%2C+and+an+intimate+lead+vocal+with+light+harmonies+on+the+chorus.+Leave+space+between+phrases.) · Suggested range 76–92 BPM
+<!-- example:end -->
 
-## Related Resources
+Opening a draft fills in the editor. You can change the text before generating audio. Sign in and check the credit cost before you generate. Keep private lyrics out of shared links.
 
-- [`lyric-structure-tools`](https://github.com/ai-song-generator/lyric-structure-tools) — Zero-dependency Python CLI to check section tags, line lengths, and syllable pacing before generating audio.
-- [Songbounce](https://songbounce.com/) — Web workspace for turning lyrics, ideas, or hummed melodies into songs.
+## Use the data locally
 
-## License
+[templates/genres.json](templates/genres.json) is the source for the examples. Read it directly with Python 3.9+ using only the standard library.
 
-MIT License. See [`LICENSE`](./LICENSE).
+```python
+import json
+from pathlib import Path
+
+catalog = json.loads(Path("templates/genres.json").read_text(encoding="utf-8"))
+for genre in catalog["genres"]:
+    if genre["id"] == "lofi-instrumental":
+        print(genre["example_prompt"])
+```
+
+Use `id` as the stable key. The [JSON Schema](templates/genres.schema.json) describes the data format. Tempo ranges and section orders are suggestions. The links load the prompt and relevant editor settings, leaving the section outline as a reference.
+
+Run `python3 catalog.py` to check the examples, or see the [contribution guide](CONTRIBUTING.md) to make changes. To check your own lyric sections locally, use [Lyric Structure Tools](https://github.com/ai-song-generator/lyric-structure-tools).
+
+[Changelog](CHANGELOG.md) · [MIT license](LICENSE)

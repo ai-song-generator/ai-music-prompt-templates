@@ -1,0 +1,34 @@
+{
+  "pop": {
+    "use": "A hook that stands out after a quiet verse",
+    "edit": "Keep the verse guitar muted and save the claps and stacked voices for the chorus."
+  },
+  "rnb-neo-soul": {
+    "use": "A late-night conversation",
+    "edit": "Leave gaps between lines. Let the backing voices answer the lead in the chorus."
+  },
+  "kpop-synth-pop": {
+    "use": "A dance break between vocal hooks",
+    "edit": "Place the bass drop at the chorus entrance. Give the dancers a short rhythmic break after the hook."
+  },
+  "acoustic-folk": {
+    "use": "A story that builds one verse at a time",
+    "edit": "Delay the shaker until verse two and keep the harmony for the last chorus."
+  },
+  "hip-hop-boom-bap": {
+    "use": "A verse with room for a punch line",
+    "edit": "Keep the piano figure on a loop so the rapper can pause between bars without losing the pulse."
+  },
+  "country-pop": {
+    "use": "A road-trip sing-along",
+    "edit": "Use short pedal steel fills around the story, then bring the voices together on the hook."
+  },
+  "indie-rock": {
+    "use": "An intimate verse that opens into a full band",
+    "edit": "Keep the verse delivery conversational. Widen the guitars as the voice rises in the chorus."
+  },
+  "lofi-instrumental": {
+    "use": "A study loop with no words",
+    "edit": "Give the melody to the muted guitar. Use two alternating loops in place of a sung chorus."
+  }
+}
