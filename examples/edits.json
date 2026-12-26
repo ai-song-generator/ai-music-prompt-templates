@@ -1,34 +1,103 @@
 {
   "pop": {
     "use": "A hook that stands out after a quiet verse",
-    "edit": "Keep the verse guitar muted and save the claps and stacked voices for the chorus."
+    "edit": "Keep the verse guitar muted and save the claps and stacked voices for the chorus.",
+    "before": "The chorus needs to feel twice as big as the verse without speeding up.",
+    "voice": "vocal",
+    "draft": {
+      "style": "Upbeat modern pop",
+      "prompt": "118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with crisp claps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly."
+    }
   },
   "rnb-neo-soul": {
     "use": "A late-night conversation",
-    "edit": "Leave gaps between lines. Let the backing voices answer the lead in the chorus."
+    "edit": "Leave gaps between lines. Let the backing voices answer the lead in the chorus.",
+    "before": "A quiet exchange after midnight. Give the singer time to think between lines.",
+    "voice": "vocal",
+    "featured": true
   },
   "kpop-synth-pop": {
     "use": "A dance break between vocal hooks",
-    "edit": "Place the bass drop at the chorus entrance. Give the dancers a short rhythmic break after the hook."
+    "edit": "Place the bass drop at the chorus entrance. Give the dancers a short rhythmic break after the hook.",
+    "before": "Give the dancers a clear cue to change formation after the hook.",
+    "voice": "vocal"
   },
   "acoustic-folk": {
     "use": "A story that builds one verse at a time",
-    "edit": "Delay the shaker until verse two and keep the harmony for the last chorus."
+    "edit": "Delay the shaker until verse two and keep the harmony for the last chorus.",
+    "before": "A storyteller starts alone. Let someone else join in near the end.",
+    "voice": "vocal"
   },
   "hip-hop-boom-bap": {
     "use": "A verse with room for a punch line",
-    "edit": "Keep the piano figure on a loop so the rapper can pause between bars without losing the pulse."
+    "edit": "Keep the piano figure on a loop so the rapper can pause between bars without losing the pulse.",
+    "before": "I want the last word of each joke to land before the next line starts.",
+    "voice": "vocal"
   },
   "country-pop": {
     "use": "A road-trip sing-along",
-    "edit": "Use short pedal steel fills around the story, then bring the voices together on the hook."
+    "edit": "Use short pedal steel fills around the story, then bring the voices together on the hook.",
+    "before": "A driver starts the story and the whole car joins in at the chorus.",
+    "voice": "vocal"
   },
   "indie-rock": {
     "use": "An intimate verse that opens into a full band",
-    "edit": "Keep the verse delivery conversational. Widen the guitars as the voice rises in the chorus."
+    "edit": "Keep the verse delivery conversational. Widen the guitars as the voice rises in the chorus.",
+    "before": "Start like a message to one friend and finish like a roomful of people.",
+    "voice": "vocal"
   },
   "lofi-instrumental": {
     "use": "A study loop with no words",
-    "edit": "Give the melody to the muted guitar. Use two alternating loops in place of a sung chorus."
+    "edit": "Give the melody to the muted guitar. Use two alternating loops in place of a sung chorus.",
+    "before": "Something quiet to read to, with a tune I can follow and no words.",
+    "voice": "instrumental"
+  },
+  "jazz-podcast": {
+    "use": "A podcast intro that leaves room for speech",
+    "edit": "Pick the exact beat where the host enters. Move the trumpet cutoff to that beat and keep the bass going underneath.",
+    "before": "Give the show a short signature and get out of the way when the host starts.",
+    "voice": "instrumental"
+  },
+  "ambient-documentary": {
+    "use": "A documentary transition from archive to present",
+    "edit": "Choose one sound to cross the cut. Try holding the glass drone until the new shot settles, then fade it under the strings.",
+    "before": "An old photograph dissolves into the same street today. Give the cut a quiet sense of time passing.",
+    "voice": "instrumental"
+  },
+  "chiptune-puzzle": {
+    "use": "A puzzle game loop for long turns",
+    "edit": "Give the bass the same pulse in both loops. Try replacing the last click with a rest to test the join.",
+    "before": "Keep a player company while they think. The restart should feel like the next turn.",
+    "voice": "instrumental"
+  },
+  "breakbeat-sport": {
+    "use": "A sports highlight reel with a replay",
+    "edit": "Align the first full snare after the break with the landing. If the cut feels rushed, extend the single kick passage by one bar.",
+    "before": "Make the replay hang in the air and bring the crowd back on the landing.",
+    "voice": "instrumental"
+  },
+  "chamber-waltz": {
+    "use": "A wedding entrance with a clear walking pulse",
+    "edit": "Count the first steps against the cello. Save the harp for the stopping point so the entrance has a clear ending.",
+    "before": "Give two people a steady pace down the aisle and a gentle place to stop.",
+    "voice": "instrumental"
+  },
+  "disco-funk": {
+    "use": "A dance class with call and response",
+    "edit": "Keep each question inside one bar. Leave the next bar to the group and let the handclaps keep time through each answer.",
+    "before": "I need short vocal cues the class can answer without missing a step.",
+    "voice": "vocal"
+  },
+  "folk-duet": {
+    "use": "A farewell song from two points of view",
+    "edit": "Assign the first two verses to different singers. Save the first shared line for the moment the stories agree.",
+    "before": "Two friends remember the same departure differently. Let them find common ground near the end.",
+    "voice": "vocal"
+  },
+  "garage-pop": {
+    "use": "A night ride montage with a vocal hook",
+    "edit": "Time the first bass slide to the skyline reveal. Move the piano cutoff a beat earlier to give the slide room.",
+    "before": "Keep the bike moving through quiet streets. Let the skyline reveal have its own sound.",
+    "voice": "vocal"
   }
 }

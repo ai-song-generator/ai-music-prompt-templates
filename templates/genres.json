@@ -81,6 +81,86 @@
       "instruments": ["mellow jazz guitar chords", "soft dusty Rhodes", "relaxed low-passed drums", "gentle rain ambience"],
       "recommended_structure": ["Intro", "Loop A", "Loop B", "Break", "Loop A", "Outro"],
       "example_prompt": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar melody, warm low-passed boom bap drums, and light tape hiss."
+    },
+    {
+      "id": "jazz-podcast",
+      "name": "Small Combo Jazz",
+      "bpm_range": "80-100",
+      "moods": ["warm", "curious", "relaxed"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["brushed snare", "upright bass", "muted trumpet", "piano"],
+      "recommended_structure": ["Intro", "Theme", "Break", "Outro"],
+      "example_prompt": "Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then a short muted trumpet call. Drop the horn under the host and let soft piano chords mark each new phrase."
+    },
+    {
+      "id": "ambient-documentary",
+      "name": "Ambient Documentary",
+      "bpm_range": "60-76",
+      "moods": ["suspended", "reflective", "fragile"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["felt piano", "bowed glass", "low strings"],
+      "recommended_structure": ["Intro", "Theme", "Interlude", "Reprise", "Outro"],
+      "example_prompt": "Instrumental ambient score at 66 BPM. Space felt piano strikes over a bowed glass drone. Let low strings enter as the archive footage fades, then leave one piano note ringing into silence."
+    },
+    {
+      "id": "chiptune-puzzle",
+      "name": "Puzzle Chiptune",
+      "bpm_range": "90-112",
+      "moods": ["playful", "focused", "curious"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["square wave lead", "triangle bass", "noise percussion"],
+      "recommended_structure": ["Loop A", "Loop B", "Loop A"],
+      "example_prompt": "Instrumental chiptune at 104 BPM. Set a clipped square wave tune against a bouncing triangle bass. Trade the tune for soft noise clicks in loop B. End on a pickup into loop A with no fade."
+    },
+    {
+      "id": "breakbeat-sport",
+      "name": "Sports Breakbeat",
+      "bpm_range": "150-174",
+      "moods": ["driving", "urgent", "kinetic"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["chopped drums", "sub bass", "brass stabs"],
+      "recommended_structure": ["Intro", "Theme", "Break", "Reprise", "Outro"],
+      "example_prompt": "Instrumental breakbeat at 164 BPM. Chop a live drum groove over a steady sub bass. Cut to a single kick for the slow motion replay, then bring the full break back with short brass stabs."
+    },
+    {
+      "id": "chamber-waltz",
+      "name": "Chamber Waltz",
+      "bpm_range": "78-96",
+      "moods": ["gentle", "warm", "ceremonial"],
+      "vocals": "none (instrumental only)",
+      "instruments": ["pizzicato cello", "viola", "violin", "harp"],
+      "recommended_structure": ["Intro", "Theme", "Interlude", "Reprise", "Coda"],
+      "example_prompt": "Instrumental chamber waltz at 84 BPM in 3/4. Put plucked cello on beat one and soft viola chords on two and three. Let a solo violin rise over the repeat and close on one unhurried harp roll."
+    },
+    {
+      "id": "disco-funk",
+      "name": "Disco Funk",
+      "bpm_range": "108-122",
+      "moods": ["playful", "confident", "bright"],
+      "vocals": "low rhythmic lead with short group replies",
+      "instruments": ["octave bass", "dry guitar", "handclaps", "strings"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Break", "Final Chorus"],
+      "example_prompt": "Disco funk at 114 BPM. Lock octave bass to a dry guitar chop. Have a low lead ask short questions and a group answer over handclaps. Strip back to bass alone before strings lift the final chorus."
+    },
+    {
+      "id": "folk-duet",
+      "name": "Folk Duet",
+      "bpm_range": "72-88",
+      "moods": ["wistful", "intimate", "hopeful"],
+      "vocals": "two distinct solo voices, unison chorus, two-part harmony at the end",
+      "instruments": ["nylon string guitar", "accordion", "upright bass"],
+      "recommended_structure": ["Intro", "Verse 1", "Verse 2", "Chorus", "Bridge", "Final Chorus", "Outro"],
+      "example_prompt": "Folk duet at 80 BPM. Give each singer a verse over nylon string guitar. Add a soft accordion between voices and upright bass when they meet in unison. Split into harmony on the final chorus."
+    },
+    {
+      "id": "garage-pop",
+      "name": "UK Garage Pop",
+      "bpm_range": "126-138",
+      "moods": ["restless", "electric", "light"],
+      "vocals": "breathy syncopated lead, short hook with space for a bass reply",
+      "instruments": ["skipping kick", "rim clicks", "electric piano", "sub bass"],
+      "recommended_structure": ["Intro", "Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Chorus", "Outro"],
+      "example_prompt": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a sliding sub bass answers the hook."
     }
   ]
 }
