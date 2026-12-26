@@ -29,6 +29,21 @@ Choose a template by its stable `id`. The files below contain written instructio
 
 Check for optional fields, including `variation`, before use. The [schema](../dist/catalog.schema.json) lists required properties. The local checker also validates unique IDs, matching tempos and editor limits in UTF-16 code units.
 
+## Read the CSV in Python
+
+Run the [standard library example](../examples/read_csv.py) with Python 3.9 or later.
+
+```sh
+python3 examples/read_csv.py acoustic-folk
+```
+
+```text
+Sections: Intro -> Verse 1 -> Chorus -> Verse 2 -> Chorus -> Bridge -> Final Chorus -> Outro
+Instrumental: false
+```
+
+Keep the sections as a list so both choruses stay in place. Decode the editor cell with `json.loads` before checking `instrumental`. The string `"false"` is truthy in Python, but the decoded Boolean is false.
+
 ## Find instrumentals in a tempo range
 
 Run the [JavaScript example](../examples/read-catalog.mjs) with Node.js 18 or newer. It reads the local file and prints the matching editor settings.
