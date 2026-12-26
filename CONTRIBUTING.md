@@ -44,3 +44,7 @@ For security concerns, [report privately](https://github.com/ai-song-generator/.
 Use `python3 -m pip install --only-binary=:all: -r requirements-quality.txt` in the development environment. Run `ruff check .` and `python3 scripts/check_docs.py`. Node.js 18+ runs the optional JavaScript example test. For coverage, run `coverage erase`, `coverage run -m unittest discover -s tests`, `coverage combine` and `coverage report -m` in sequence.
 
 For a release, update `VERSION`, the changelog and pinned examples. Regenerate the catalog. Use `python3 scripts/build_release.py ../prompt-assets` with a fresh directory. Inside it run `sha256sum -c SHA256SUMS` or `shasum -a 256 -c SHA256SUMS`. The script only assembles files locally. Publish the reviewed commit after checks pass and verify downloads against the manifest.
+
+## Cross-platform checks
+
+The required workflow checks Linux and Windows, then runs coverage and a release rehearsal. [macOS compatibility](.github/workflows/macos.yml) runs separately for each branch push and for pull requests from forks. On a same-repository PR, read the push result for that commit. If GitHub cannot allocate a Mac, run the suite from a clean checkout on macOS before releasing. Record the tested commit, Python version and architecture.
