@@ -1,8 +1,29 @@
 # AI Music Prompt Templates
 
-Find a starting point for a track, then change one musical decision. Songbounce’s 16 original briefs cover vocal hooks, duets, music under speech, game loops and more.
+[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
 
-**[Browse the prompts and editable drafts](examples/try.md)** · [Download the v1.1.0 JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.1.0/genres-v1.1.0.json) · [Writing guide](guides/prompt-writing-guide.md)
+[![Checks](https://github.com/ai-song-generator/ai-music-prompt-templates/actions/workflows/templates.yml/badge.svg)](https://github.com/ai-song-generator/ai-music-prompt-templates/actions/workflows/templates.yml)
+[![Release](https://img.shields.io/github/v/release/ai-song-generator/ai-music-prompt-templates)](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/latest)
+![Python 3.9 or later](https://img.shields.io/badge/python-3.9%2B-3973a6)
+[![MIT](https://img.shields.io/badge/license-MIT-9cc955)](LICENSE)
+
+**40 original music briefs, each with two ways to arrange it.** Find a sound, compare one creative choice and copy the idea into your own workflow. Includes 22 vocal and 18 instrumental arrangements, editable drafts and troubleshooting notes.
+
+**[Browse all 40](examples/try.md)** · [Download JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.2.0/catalog.json) · [CSV](dist/prompts.csv) · [JSONL](dist/prompts.jsonl) · [Data guide](guides/data.md)
+
+![Offline search, editor fields and a lyric outline from the command line](assets/demo.gif)
+
+## Where do you want to start?
+
+| I need… | Try | What to change |
+| --- | --- | --- |
+| Music under a speaking voice | [Podcast intro](examples/try.md#template-jazz-podcast) | Where to leave space for the host |
+| A verse that builds without a tempo change | [Acoustic folk](examples/try.md#template-acoustic-folk) | Which verse gets the shaker |
+| Music that survives repeated playback | [Puzzle game](examples/try.md#template-chiptune-puzzle) | The transition back to the first loop |
+| A melody for two characters | [Folk duet](examples/try.md#template-folk-duet) | Who leads and when voices meet |
+| Room for a line of dialogue | [Cinematic piano](examples/try.md#template-emotional-piano) | When the accompaniment steps back |
+
+[Study three production problems](guides/workshop.md) or start with the editable example below. Variations show intended changes in writing. Actual results depend on the model, settings and take.
 
 <!-- example:start -->
 ## R&B / Neo-Soul at 84 BPM
@@ -18,30 +39,41 @@ Try delaying the harmonies until the second chorus. The link fills in the idea, 
 
 ## Find a prompt offline
 
-[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.1.0.zip). In the extracted directory, use Python 3.9+ with no extra packages. To get a copyable brief for a podcast intro, run
+[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.2.0.zip). In the extracted directory, use Python 3.9+ with no extra packages.
 
 ```sh
-python3 catalog.py find --use podcast --format copy
-```
-
-> Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then a short muted trumpet call. Drop the horn under the host and let soft piano chords mark each new phrase.
-
-Combine filters to narrow the list or export a draft.
-
-```sh
+python3 catalog.py find --query "cinematic piano"
+python3 catalog.py find --query duet --voice vocal
+python3 catalog.py find --similar-to acoustic-folk
 python3 catalog.py find --bpm 84 --voice instrumental
-python3 catalog.py find --mood warm --instrument piano --voice vocal --format json
-python3 catalog.py find --id lofi-instrumental --format url
 ```
 
-- `--bpm` matches the inclusive suggested range. It leaves the example tempo unchanged.
-- `--mood`, `--instrument` and `--use` match partial text regardless of case. `--id` takes an exact ID.
-- The default list shows IDs and use cases. `copy` prints full prompts, `url` prints draft links and `json` includes the editor fields. An empty JSON search returns `[]`.
+Search English terms with `--query`. Narrow by `--use`, `--instrument`, `--mood`, `--voice` or exact `--id`. The BPM filter searches an inclusive suggested range. The original tempo stays intact.
 
-## Work with the data
+## Copy the right fields
 
-[genres.json](templates/genres.json) keeps the [v1.0.0 data format](templates/genres.schema.json). Join it to [edits.json](examples/edits.json) by `id` for use cases, voice settings and editor overrides. Run `python3 catalog.py` to check the catalog and generated examples.
+```sh
+python3 catalog.py find --id pop --format editor
+python3 catalog.py find --id acoustic-folk --variation b --format editor
+python3 catalog.py find --id jazz-podcast --format copy
+python3 catalog.py find --id lofi-instrumental --format url
+python3 catalog.py find --query rap --format json
+```
 
-[Four planned listening comparisons](guides/listening.md) isolate a voice setting, tempo, shaker entrance and prompt detail. They have no recorded results. For songs with lyrics, [Lyric Structure Tools](https://github.com/ai-song-generator/lyric-structure-tools) checks section labels locally.
+Use `editor` for separate Idea, Styles, Title and Instrumental settings. The general `copy` format keeps the full text, which can exceed an editor's idea limit. In the Pop draft, Styles holds the genre so the idea fits in 200 characters. Draft links open version A. For B, use the copyable alternative in [the catalog](examples/try.md) or the command above.
 
-[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+## Turn a brief into a lyric draft
+
+```sh
+python3 catalog.py find --id acoustic-folk --format outline > folk.txt
+```
+
+Choose one vocal template. Write your own lines below each label, mark any silent introduction as `[Instrumental Intro]` and leave blank lines between sections. Check the completed file locally with [Lyric Structure Tools](https://github.com/ai-song-generator/lyric-structure-tools). An empty outline is a writing aid. It will trigger warnings until filled.
+
+## Reuse or contribute
+
+[Data contracts and JavaScript example](guides/data.md) · [Writing guide](guides/prompt-writing-guide.md) · [Four listening plans](guides/listening.md)
+
+The [original genre data](templates/genres.json) and its v1.0.0 schema remain available. The [joined catalog](dist/catalog.json) includes both directions, editor settings, a draft URL and notes for each brief. Run `python3 catalog.py` to check sources and generated files.
+
+[Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

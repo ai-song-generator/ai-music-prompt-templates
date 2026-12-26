@@ -161,6 +161,246 @@
       "instruments": ["skipping kick", "rim clicks", "electric piano", "sub bass"],
       "recommended_structure": ["Intro", "Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Chorus", "Outro"],
       "example_prompt": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a sliding sub bass answers the hook."
+    },
+    {
+      "id": "dream-pop",
+      "name": "Dream Pop",
+      "bpm_range": "76-94",
+      "moods": ["weightless", "wistful", "hazy"],
+      "vocals": "hushed lead with a second voice on the last word of each chorus line",
+      "instruments": ["tremolo guitar", "slow drums", "sustained synth pad"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Chorus", "Instrumental Break", "Final Chorus"],
+      "example_prompt": "Dream pop at 86 BPM. Brush a tremolo guitar across a soft synth pad and slow drums. Keep the verse vocal close. Double the last word of each chorus line in a whisper."
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "bpm_range": "98-118",
+      "moods": ["neon", "urgent", "nostalgic"],
+      "vocals": "low solo verse with a sustained high chorus",
+      "instruments": ["sequenced bass", "gated snare", "analog synth lead", "drum machine"],
+      "recommended_structure": ["Intro", "Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Chorus", "Outro"],
+      "example_prompt": "Vocal synthwave at 108 BPM. Run a pulsing bass under gated snare hits and a low solo verse. At the soaring chorus, play the lead synth an octave above the vocal."
+    },
+    {
+      "id": "bedroom-pop",
+      "name": "Bedroom Pop",
+      "bpm_range": "80-104",
+      "moods": ["shy", "homespun", "tender"],
+      "vocals": "quiet dry lead and a deliberately uneven double",
+      "instruments": ["clean electric guitar", "desk taps", "cassette keys"],
+      "recommended_structure": ["Verse 1", "Chorus", "Verse 2", "Chorus", "Outro"],
+      "example_prompt": "Bedroom pop at 94 BPM. Use desk taps, clean electric guitar and wobbly cassette keys behind a soft dry vocal. Double just the hook ending with a loose second take."
+    },
+    {
+      "id": "house",
+      "name": "Vocal House",
+      "bpm_range": "118-128",
+      "moods": ["buoyant", "sunny", "propulsive"],
+      "vocals": "short solo hook repeated over a club groove",
+      "instruments": ["house kick", "offbeat open hat", "piano stabs", "bass"],
+      "recommended_structure": ["Intro", "Verse 1", "Hook", "Instrumental Break", "Hook", "Outro"],
+      "example_prompt": "Vocal house at 124 BPM. Four kicks per bar, offbeat hats and clipped piano chords. Repeat a short sung hook over a springy bass. End with eight bars of drums alone."
+    },
+    {
+      "id": "techno",
+      "name": "Dub Techno",
+      "bpm_range": "122-136",
+      "moods": ["hypnotic", "nocturnal", "spacious"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["deep kick", "filtered synth chord", "closed hats", "tape delay"],
+      "recommended_structure": ["Intro", "Groove", "Break", "Groove", "Outro"],
+      "example_prompt": "Instrumental dub techno at 128 BPM. Keep a deep kick and closed hats steady. Send one filtered chord to a quarter-note delay. Open the filter one notch every eight bars."
+    },
+    {
+      "id": "trance",
+      "name": "Uplifting Trance",
+      "bpm_range": "132-144",
+      "moods": ["euphoric", "expansive", "bright"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["rolling bass", "layered saw synths", "kick", "snare roll"],
+      "recommended_structure": ["Intro", "Build", "Breakdown", "Rise", "Drop", "Outro"],
+      "example_prompt": "Instrumental trance at 138 BPM. Let a wide saw synth climb over a snare roll. Cut all sound for one beat, then return with a rolling bass and steady kick beneath the same lead."
+    },
+    {
+      "id": "drum-and-bass",
+      "name": "Liquid Drum & Bass",
+      "bpm_range": "168-178",
+      "moods": ["flowing", "luminous", "restless"],
+      "vocals": "long soulful phrases with a short sung refrain",
+      "instruments": ["chopped break", "sub bass", "soft piano", "ride cymbal"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Instrumental Break", "Verse 2", "Final Chorus"],
+      "example_prompt": "Liquid drum and bass at 172 BPM. Roll a chopped break over smooth sub bass and soft piano. Give the singer long verse lines and a two-bar refrain over a ticking ride cymbal."
+    },
+    {
+      "id": "epic-trailer",
+      "name": "Epic Trailer",
+      "bpm_range": "84-112",
+      "moods": ["heroic", "ominous", "vast"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["low brass", "timpani", "high strings", "bass drum"],
+      "recommended_structure": ["Teaser", "Build", "Pause", "Reveal", "Sting"],
+      "example_prompt": "Instrumental epic trailer score at 96 BPM. Build from ticking high strings to rolling timpani. Pause for a beat. Put the low brass on the title hit. End on a bass drum."
+    },
+    {
+      "id": "emotional-piano",
+      "name": "Emotional Piano",
+      "bpm_range": "56-76",
+      "moods": ["reflective", "bittersweet", "restrained"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["felt piano", "solo cello"],
+      "recommended_structure": ["Intro", "Theme", "Pause", "Reprise", "Coda"],
+      "example_prompt": "Instrumental cinematic piano at 68 BPM. Leave wide spaces between felt piano chords. On the reprise, a cello doubles the top notes. Stop both parts before the final spoken line."
+    },
+    {
+      "id": "suspense",
+      "name": "Suspense Underscore",
+      "bpm_range": "66-88",
+      "moods": ["uneasy", "watchful", "tense"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["muted bass strings", "woodblock", "bowed cymbal"],
+      "recommended_structure": ["Pulse", "Escalation", "Hold", "Cut"],
+      "example_prompt": "Instrumental suspense at 72 BPM. Pulse muted low strings under a faint bowed cymbal. A woodblock ticks every four beats. Cut the music dry as the handle turns."
+    },
+    {
+      "id": "product-intro",
+      "name": "Product Showcase Intro",
+      "bpm_range": "100-126",
+      "moods": ["precise", "bright", "polished"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["marimba", "muted bass", "finger snaps", "bell"],
+      "recommended_structure": ["Pickup", "Reveal", "Sting"],
+      "example_prompt": "Instrumental product sting at 120 BPM in 4/4. Use a four-bar cue with marimba, snaps and muted bass. Hit one clear bell on beat one of bar four and cut the groove there."
+    },
+    {
+      "id": "travel-vlog",
+      "name": "Travel Vlog Pop",
+      "bpm_range": "100-122",
+      "moods": ["carefree", "curious", "sunny"],
+      "vocals": "wordless group hook with a single lead in the verses",
+      "instruments": ["ukulele", "palm claps", "bass guitar", "tambourine"],
+      "recommended_structure": ["Intro", "Verse 1", "Hook", "Verse 2", "Hook", "Outro"],
+      "example_prompt": "Travel pop at 112 BPM. Set a light solo verse over ukulele, bass and claps. Leave two bars for street sounds. Sing a wordless group hook with tambourine at the harbor reveal."
+    },
+    {
+      "id": "boss-battle",
+      "name": "Boss Battle",
+      "bpm_range": "138-168",
+      "moods": ["fierce", "relentless", "urgent"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["distorted bass", "floor toms", "staccato strings", "low horns"],
+      "recommended_structure": ["Warning", "Phase A", "Turn", "Phase B", "Loop"],
+      "example_prompt": "Instrumental boss battle at 156 BPM. Staccato strings jab over distorted bass and floor toms. Signal phase two with a low horn blast. Keep the pulse running into the loop."
+    },
+    {
+      "id": "fantasy-rpg",
+      "name": "Fantasy RPG Town",
+      "bpm_range": "72-92",
+      "moods": ["welcoming", "pastoral", "unhurried"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["lute", "wooden flute", "frame drum", "fiddle"],
+      "recommended_structure": ["Gate", "Market", "Courtyard", "Market", "Loop"],
+      "example_prompt": "Instrumental fantasy RPG at 82 BPM. Lute and frame drum keep an easy pace. The flute plays a market tune. In the courtyard, a fiddle takes it up. Loop back on a quiet pickup."
+    },
+    {
+      "id": "cozy-game",
+      "name": "Cozy Game",
+      "bpm_range": "82-106",
+      "moods": ["cosy", "playful", "mellow"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["kalimba", "upright bass", "soft brush taps", "clarinet"],
+      "recommended_structure": ["Loop A", "Loop B", "Turnaround", "Loop A"],
+      "example_prompt": "Instrumental cozy game loop at 96 BPM. Kalimba skips above plucked bass and brush taps. A clarinet answers every second phrase. Keep the same bass pulse through the turnaround."
+    },
+    {
+      "id": "meditation",
+      "name": "Meditation Drone",
+      "bpm_range": "48-66",
+      "moods": ["still", "airy", "grounded"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["harmonium", "bamboo flute", "singing bowl"],
+      "recommended_structure": ["Arrival", "Drone", "Air", "Return", "Release"],
+      "example_prompt": "Instrumental meditation at 60 BPM. Hold a quiet harmonium drone with no drums. Let a bamboo flute breathe over it. Sound a soft bowl every eight bars as a marker for the guide."
+    },
+    {
+      "id": "deep-focus",
+      "name": "Deep Focus",
+      "bpm_range": "84-108",
+      "moods": ["focused", "measured", "steady"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["muted electric piano", "soft pulse synth", "brushed snare"],
+      "recommended_structure": ["Pattern A", "Pattern B", "Pattern A", "Loop"],
+      "example_prompt": "Instrumental deep focus at 96 BPM. Repeat a muted electric piano figure over a soft synth pulse and brushed snare. Change one inner note every eight bars. Keep the volume level."
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep Ambient",
+      "bpm_range": "44-64",
+      "moods": ["soft", "drowsy", "tranquil"],
+      "vocals": "None (instrumental only)",
+      "instruments": ["muted felt piano", "low synth pad", "bowed vibraphone"],
+      "recommended_structure": ["Settling", "Drift", "Dissolve"],
+      "example_prompt": "Instrumental sleep ambient at 54 BPM. Float muted piano and bowed vibraphone over a low pad. No percussion. Fade the piano before the vibraphone. Leave the pad to die away."
+    },
+    {
+      "id": "gospel",
+      "name": "Contemporary Gospel",
+      "bpm_range": "80-108",
+      "moods": ["joyful", "resolute", "uplifting"],
+      "vocals": "solo lead with a responsive choir and a repeated closing refrain",
+      "instruments": ["tonewheel organ", "handclaps", "bass guitar", "piano"],
+      "recommended_structure": ["Verse 1", "Chorus", "Verse 2", "Chorus", "Bridge", "Final Chorus", "Vamp"],
+      "example_prompt": "Gospel at 96 BPM. Piano and organ support a solo lead with claps on two and four. Have the choir enter after the lead finishes. Repeat the refrain over a bass vamp."
+    },
+    {
+      "id": "a-cappella",
+      "name": "A Cappella",
+      "bpm_range": "88-116",
+      "moods": ["nimble", "mischievous", "bright"],
+      "vocals": "five unaccompanied voices with vocal bass and mouth percussion",
+      "instruments": ["vocal bass", "mouth percussion", "harmony voices"],
+      "recommended_structure": ["Intro", "Verse 1", "Hook", "Verse 2", "Hook", "Break", "Final Chorus"],
+      "example_prompt": "A cappella at 104 BPM. Five voices only. Vocal bass and mouth percussion back a crisp solo hook with two close harmonies. Leave mouth percussion alone for a bar before the final chorus."
+    },
+    {
+      "id": "choir",
+      "name": "Chamber Choir",
+      "bpm_range": "58-80",
+      "moods": ["solemn", "luminous", "tender"],
+      "vocals": "four-part mixed choir with a unison opening",
+      "instruments": ["soprano", "alto", "tenor", "bass voices", "soft organ"],
+      "recommended_structure": ["Verse 1", "Chorus", "Verse 2", "Final Chorus", "Coda"],
+      "example_prompt": "Chamber choir at 72 BPM. Open in unison over soft organ. Let four voices spread into harmony on the first chorus. Release the last chord together and leave a long silence."
+    },
+    {
+      "id": "bossa-nova",
+      "name": "Bossa Nova",
+      "bpm_range": "104-132",
+      "moods": ["breezy", "mellow", "intimate"],
+      "vocals": "conversational solo singer with light syncopation",
+      "instruments": ["nylon string guitar", "upright bass", "brushes", "flute"],
+      "recommended_structure": ["Intro", "Verse 1", "Chorus", "Verse 2", "Instrumental Break", "Final Chorus"],
+      "example_prompt": "Bossa nova at 120 BPM. Syncopated nylon guitar chords, quiet brushes and upright bass under an easy solo vocal. Let the flute answer after each verse. Give it a short solo."
+    },
+    {
+      "id": "afrobeats",
+      "name": "Afrobeats",
+      "bpm_range": "94-116",
+      "moods": ["sunny", "playful", "easygoing"],
+      "vocals": "relaxed melodic lead with a small group answering the hook",
+      "instruments": ["syncopated kick", "shakers", "muted guitar", "rounded bass"],
+      "recommended_structure": ["Intro", "Verse 1", "Hook", "Verse 2", "Hook", "Bridge", "Final Chorus"],
+      "example_prompt": "Afrobeats at 106 BPM. Weave muted guitar around shakers, rounded bass and a syncopated kick. Let a relaxed lead sing the invitation. Add group answers from the first hook."
+    },
+    {
+      "id": "latin-pop",
+      "name": "Latin Pop",
+      "bpm_range": "90-108",
+      "moods": ["bold", "warm", "celebratory"],
+      "vocals": "rhythmic solo verse and a doubled sing-along chorus",
+      "instruments": ["nylon guitar", "hand percussion", "electric bass", "brass"],
+      "recommended_structure": ["Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Pre-Chorus", "Chorus", "Bridge", "Final Chorus"],
+      "example_prompt": "Latin pop at 100 BPM. Set a nimble solo verse over nylon guitar, hand drums and electric bass. Double the chorus vocal. Place a brass accent before the turn and leave the next beat open."
     }
   ]
 }

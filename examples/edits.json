@@ -1,103 +1,651 @@
 {
   "pop": {
     "use": "A hook that stands out after a quiet verse",
-    "edit": "Keep the verse guitar muted and save the claps and stacked voices for the chorus.",
+    "edit": "Swap the chorus claps for finger snaps and keep the stacked voices.",
     "before": "The chorus needs to feel twice as big as the verse without speeding up.",
     "voice": "vocal",
     "draft": {
       "style": "Upbeat modern pop",
       "prompt": "118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with crisp claps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly."
-    }
+    },
+    "aliases": [
+      "modern pop",
+      "radio pop",
+      "singalong",
+      "big chorus"
+    ],
+    "variation": "118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with finger snaps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly.",
+    "why": "Claps can mark the moment the room gets bigger. Snaps keep the beat audible while giving the singers the strongest accent.",
+    "fix": "If the verse still feels as big as the hook, ask for the guitar alone behind the first vocal line."
   },
   "rnb-neo-soul": {
     "use": "A late-night conversation",
-    "edit": "Leave gaps between lines. Let the backing voices answer the lead in the chorus.",
+    "edit": "Turn the backing harmonies into a humming reply at the end of each chorus line.",
     "before": "A quiet exchange after midnight. Give the singer time to think between lines.",
     "voice": "vocal",
-    "featured": true
+    "featured": true,
+    "aliases": [
+      "r&b",
+      "rnb",
+      "rhythm and blues",
+      "neo soul",
+      "slow jam"
+    ],
+    "variation": "Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with a hummed chorus reply. Leave space between phrases.",
+    "why": "A reply puts a second voice into the spaces the lead leaves. Listen for how long each pause feels.",
+    "fix": "If the reply runs into the next line, shorten it to one held note before the next breath."
   },
   "kpop-synth-pop": {
     "use": "A dance break between vocal hooks",
-    "edit": "Place the bass drop at the chorus entrance. Give the dancers a short rhythmic break after the hook.",
+    "edit": "Give the dancers a full two bars of drums for the change of formation.",
     "before": "Give the dancers a clear cue to change formation after the hook.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "k-pop",
+      "kpop",
+      "synth pop",
+      "dance break",
+      "choreography"
+    ],
+    "variation": "Glossy synth-pop track at 126 BPM. Arpeggiated neon synths, tight electronic drums, punchy bass drop into a high-energy chorus with crisp layered vocals and a two-bar drum break.",
+    "why": "A fixed length lets the group rehearse an eight-count in 4/4 and agree on a landing beat.",
+    "fix": "If the hook spills over the break, ask for a hard vocal cutoff on the last beat of the chorus."
   },
   "acoustic-folk": {
     "use": "A story that builds one verse at a time",
-    "edit": "Delay the shaker until verse two and keep the harmony for the last chorus.",
+    "edit": "Bring the shaker in one verse earlier. Keep the closing vocal harmony in both takes.",
     "before": "A storyteller starts alone. Let someone else join in near the end.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "folk",
+      "acoustic",
+      "singer songwriter",
+      "fingerstyle",
+      "campfire"
+    ],
+    "variation": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse one, and an honest close vocal with soft harmony on the final chorus.",
+    "why": "A late entrance marks the turn in the story. An early entrance puts the storyteller in motion from the first line.",
+    "fix": "If the shaker is hard to place, ask for a dry shaker on the offbeats and listen against the fingerpicking."
   },
   "hip-hop-boom-bap": {
     "use": "A verse with room for a punch line",
-    "edit": "Keep the piano figure on a loop so the rapper can pause between bars without losing the pulse.",
+    "edit": "Give the rapper one beat of silence at the end of every fourth bar.",
     "before": "I want the last word of each joke to land before the next line starts.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "rap",
+      "rap beat",
+      "hip hop",
+      "hiphop",
+      "boom bap",
+      "storytelling rap",
+      "bars"
+    ],
+    "variation": "Classic boom bap hip-hop at 90 BPM. Dusty jazzy piano loop, heavy crisp snare, deep bassline, and clear storytelling rap vocals with a one-beat rest every fourth bar.",
+    "why": "A predictable gap gives the audience time to catch a punch line while the piano keeps the count.",
+    "fix": "If the rapper fills the gap with ad-libs, request a piano-only beat and shorten the line leading into it."
   },
   "country-pop": {
     "use": "A road-trip sing-along",
-    "edit": "Use short pedal steel fills around the story, then bring the voices together on the hook.",
+    "edit": "Have the pedal steel answer each sung line.",
     "before": "A driver starts the story and the whole car joins in at the chorus.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "country",
+      "road trip",
+      "sing along",
+      "americana"
+    ],
+    "variation": "Sunset country pop at 106 BPM. Open acoustic strumming, pedal steel after each line, driving live snare, and a warm storytelling vocal that opens up into a wide sing-along chorus.",
+    "why": "The gaps in the story become a second part that a passenger can hum before the chorus arrives.",
+    "fix": "If the steel competes with the words, limit each reply to a single bent note on the last beat."
   },
   "indie-rock": {
     "use": "An intimate verse that opens into a full band",
-    "edit": "Keep the verse delivery conversational. Widen the guitars as the voice rises in the chorus.",
+    "edit": "Replace the moving bass melody with repeated roots underneath the guitars.",
     "before": "Start like a message to one friend and finish like a roomful of people.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "alternative rock",
+      "guitar band",
+      "alt rock",
+      "band"
+    ],
+    "variation": "Driving indie rock at 128 BPM. Bright reverbed guitars, pulsing bass on root notes, live punchy drums, and a candid vocal that starts intimate in the verse and opens up across a wide guitar chorus.",
+    "why": "Fewer competing melodies can make a conversational verse easier to follow. Listen for a change in the pull toward the hook.",
+    "fix": "If the verse loses momentum, put a short bass pickup just before each chord change."
   },
   "lofi-instrumental": {
     "use": "A study loop with no words",
-    "edit": "Give the melody to the muted guitar. Use two alternating loops in place of a sung chorus.",
+    "edit": "Trade the guitar tune for quiet chord strokes.",
     "before": "Something quiet to read to, with a tune I can follow and no words.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "lo-fi",
+      "lofi",
+      "lo fi",
+      "chillhop",
+      "study beats",
+      "reading"
+    ],
+    "variation": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar chords, warm low-passed boom bap drums, and light tape hiss.",
+    "why": "A recurring melody gives the ear something to follow. Chords let the listener glance away from the music and back to the page.",
+    "fix": "If the two chord parts sound crowded, move the guitar above the Rhodes and have it play only on beat four."
   },
   "jazz-podcast": {
     "use": "A podcast intro that leaves room for speech",
-    "edit": "Pick the exact beat where the host enters. Move the trumpet cutoff to that beat and keep the bass going underneath.",
+    "edit": "Shrink the trumpet call to one note after the two opening bars.",
     "before": "Give the show a short signature and get out of the way when the host starts.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "podcast",
+      "spoken word",
+      "talk show",
+      "broadcast",
+      "combo jazz"
+    ],
+    "variation": "Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then one muted trumpet note. Drop the horn under the host and let soft piano chords mark each new phrase.",
+    "why": "A single note gives the host a clear cue to begin. A longer call leaves more room for the show to establish its identity.",
+    "fix": "If the opening line gets lost, record a scratch introduction and cut the trumpet just before the first syllable."
   },
   "ambient-documentary": {
     "use": "A documentary transition from archive to present",
-    "edit": "Choose one sound to cross the cut. Try holding the glass drone until the new shot settles, then fade it under the strings.",
+    "edit": "Hold the strings back until the first present-day shot is already on screen.",
     "before": "An old photograph dissolves into the same street today. Give the cut a quiet sense of time passing.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "documentary",
+      "archive",
+      "film transition",
+      "atmospheric score"
+    ],
+    "variation": "Instrumental ambient score at 66 BPM. Space felt piano strikes over a bowed glass drone. Let low strings enter after the archive footage fades, then leave one piano note ringing into silence.",
+    "why": "The glass drone bridges the pictures. A later string entrance lets the audience notice the new street before the music reacts.",
+    "fix": "If the dissolve feels too dramatic, bring in just one low bowed instrument and keep it at the level of the drone."
   },
   "chiptune-puzzle": {
     "use": "A puzzle game loop for long turns",
-    "edit": "Give the bass the same pulse in both loops. Try replacing the last click with a rest to test the join.",
+    "edit": "Remove the pickup and leave a small rest at the join.",
     "before": "Keep a player company while they think. The restart should feel like the next turn.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "8-bit",
+      "8bit",
+      "retro game",
+      "puzzle",
+      "chip music"
+    ],
+    "variation": "Instrumental chiptune at 104 BPM. Set a clipped square wave tune against a bouncing triangle bass. Trade the tune for soft noise clicks in loop B. Leave a short rest before loop A. No fade.",
+    "why": "A pickup pulls the listener into the restart. A rest may make each pass feel like a new puzzle turn.",
+    "fix": "If the seam catches your ear, place two copies end to end and check the bass pulse across the join before shortening the rest."
   },
   "breakbeat-sport": {
     "use": "A sports highlight reel with a replay",
-    "edit": "Align the first full snare after the break with the landing. If the cut feels rushed, extend the single kick passage by one bar.",
+    "edit": "Give the slow-motion replay a second kick before the break returns.",
     "before": "Make the replay hang in the air and bring the crowd back on the landing.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "sports",
+      "highlights",
+      "action replay",
+      "slow motion",
+      "breakbeats"
+    ],
+    "variation": "Instrumental breakbeat at 164 BPM. Chop a live drum groove over a steady sub bass. Cut to two kicks for the slow motion replay, then bring the full break back with short brass stabs.",
+    "why": "Two impacts can mark the takeoff and the apex separately. A single hit leaves a longer suspended moment.",
+    "fix": "If the brass lands before the picture does, align the returning snare with the landing and trim the replay section to fit."
   },
   "chamber-waltz": {
     "use": "A wedding entrance with a clear walking pulse",
-    "edit": "Count the first steps against the cello. Save the harp for the stopping point so the entrance has a clear ending.",
+    "edit": "Close the entrance on a single soft harp chord instead of a roll.",
     "before": "Give two people a steady pace down the aisle and a gentle place to stop.",
-    "voice": "instrumental"
+    "voice": "instrumental",
+    "aliases": [
+      "waltz",
+      "wedding",
+      "bridal",
+      "processional",
+      "aisle"
+    ],
+    "variation": "Instrumental chamber waltz at 84 BPM in 3/4. Put plucked cello on beat one and soft viola chords on two and three. Let a solo violin rise over the repeat and close on one short harp chord.",
+    "why": "A chord gives the couple one instant to stop on. A roll spreads the arrival over the last step.",
+    "fix": "If the walkers hurry into the second beat, accent the plucked cello and soften both viola strokes."
   },
   "disco-funk": {
     "use": "A dance class with call and response",
-    "edit": "Keep each question inside one bar. Leave the next bar to the group and let the handclaps keep time through each answer.",
+    "edit": "Put every group answer on the first beat.",
     "before": "I need short vocal cues the class can answer without missing a step.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "funk",
+      "disco",
+      "dance class",
+      "call and response",
+      "fitness"
+    ],
+    "variation": "Disco funk at 114 BPM. Lock octave bass to a dry guitar chop. Have a low lead ask short questions and a group reply on beat one to claps. Strip back to bass alone before strings lift the final chorus.",
+    "why": "The class can land the answer and the first step of a move together, even during a change of direction.",
+    "fix": "If the question crowds the answer, limit the lead to beats one and two of the previous bar. Let the group breathe on three and four."
   },
   "folk-duet": {
     "use": "A farewell song from two points of view",
-    "edit": "Assign the first two verses to different singers. Save the first shared line for the moment the stories agree.",
+    "edit": "Keep both singers on the same notes all the way through the last chorus.",
     "before": "Two friends remember the same departure differently. Let them find common ground near the end.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "duet",
+      "two singers",
+      "two voices",
+      "harmony",
+      "farewell"
+    ],
+    "variation": "Folk duet at 80 BPM. Give each singer a verse over nylon string guitar. Add a soft accordion between voices and upright bass when they meet in unison. Stay in unison on the final chorus.",
+    "why": "Unison can suggest a shared memory. A split into harmony can leave room for two interpretations of the same goodbye.",
+    "fix": "If the verses sound like one person, ask for a low, dry first voice and a higher, airy second voice."
   },
   "garage-pop": {
     "use": "A night ride montage with a vocal hook",
-    "edit": "Time the first bass slide to the skyline reveal. Move the piano cutoff a beat earlier to give the slide room.",
+    "edit": "Replace the bass slide with a short, sharply defined reply.",
     "before": "Keep the bike moving through quiet streets. Let the skyline reveal have its own sound.",
-    "voice": "vocal"
+    "voice": "vocal",
+    "aliases": [
+      "ukg",
+      "uk garage",
+      "two step",
+      "2-step",
+      "night ride"
+    ],
+    "variation": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a clipped sub bass answers the hook.",
+    "why": "A slide stretches the reveal across a shot. A clipped reply gives the editor a point to cut on.",
+    "fix": "If the reply is hard to hear on a phone, double just the start of the bass note with a quiet plucked synth."
+  },
+  "dream-pop": {
+    "use": "A bedroom window scene that slips into a daydream",
+    "edit": "Shift the whisper from the end of each line to the beginning.",
+    "before": "A commuter imagines the city floating away. I want to hear the exact moment the street goes quiet.",
+    "voice": "vocal",
+    "aliases": [
+      "dream pop",
+      "dreampop",
+      "hazy guitar",
+      "daydream",
+      "whispered vocals"
+    ],
+    "variation": "Dream pop at 86 BPM. Brush a tremolo guitar across a soft synth pad and slow drums. Keep the verse vocal close. Double the first word of each chorus line in a whisper.",
+    "why": "A trailing voice can blur into the next chord. An opening double draws attention to the start of a thought.",
+    "fix": "If the words dissolve into the pad, ask for dry lead vocals and put the long reverb on the guitar alone."
+  },
+  "synthwave": {
+    "use": "A night drive through a tunnel into open sky",
+    "edit": "Move the synth from above the singer to below the singer.",
+    "before": "The camera clears the tunnel at the first chorus. Give that cut a change of altitude.",
+    "voice": "vocal",
+    "aliases": [
+      "synth wave",
+      "retrowave",
+      "retro pop",
+      "80s",
+      "night drive"
+    ],
+    "variation": "Vocal synthwave at 108 BPM. Run a pulsing bass under gated snare hits and a low solo verse. At the soaring chorus, play the lead synth an octave below the vocal.",
+    "why": "Register changes the perceived height of the hook even when both parts follow the same tune.",
+    "fix": "If the lower line collides with the bass, let the synth answer only during the gaps in the bass pattern."
+  },
+  "bedroom-pop": {
+    "use": "A homemade voice memo for a friend moving away",
+    "edit": "Start the double on the first word of the hook instead of the last few.",
+    "before": "Keep the small sounds of a room in the recording. I want the chorus to feel like a second take on the same phone.",
+    "voice": "vocal",
+    "aliases": [
+      "bedroom",
+      "diy",
+      "home recording",
+      "voice memo",
+      "indie pop"
+    ],
+    "variation": "Bedroom pop at 94 BPM. Use desk taps, clean electric guitar and wobbly cassette keys behind a soft dry vocal. Double the entire hook with a loose second take.",
+    "why": "A longer double can make the chorus feel fuller while keeping the same small collection of instruments.",
+    "fix": "If the double obscures the words, have the second voice hum the tune while the lead carries the consonants."
+  },
+  "house": {
+    "use": "A rooftop DJ set with room to mix in the next record",
+    "edit": "Double the length of the drum outro.",
+    "before": "Give the crowd a phrase they can join halfway through, then leave a clean exit for the DJ.",
+    "voice": "vocal",
+    "aliases": [
+      "house music",
+      "piano house",
+      "dancefloor",
+      "dj set",
+      "club"
+    ],
+    "variation": "Vocal house at 124 BPM. Four kicks per bar, offbeat hats and clipped piano chords. Repeat a short sung hook over a springy bass. End with sixteen bars of drums alone.",
+    "why": "A longer stretch of the same beat gives the incoming bassline time to settle before the next vocal enters.",
+    "fix": "If the singer returns over the exit, specify a final vocal cutoff at the last hook and count the clean bars before mixing."
+  },
+  "techno": {
+    "use": "A late club set built around one changing echo",
+    "edit": "Change the echo spacing while holding the filter movement steady.",
+    "before": "Give a dancer something new to follow halfway through a long groove without introducing a second tune.",
+    "voice": "instrumental",
+    "aliases": [
+      "techno",
+      "dub",
+      "minimal techno",
+      "warehouse",
+      "four on the floor"
+    ],
+    "variation": "Instrumental dub techno at 128 BPM. Keep a deep kick and closed hats steady. Send one filtered chord to a dotted eighth-note delay. Open the filter one notch every eight bars.",
+    "why": "Quarter notes land with the pulse. A dotted eighth lets the echo move across the beats before the pattern lines up again.",
+    "fix": "If the echoes fill every space, ask for only two quiet repeats after each chord."
+  },
+  "trance": {
+    "use": "A festival peak with an unmistakable return of the beat",
+    "edit": "Stretch the silence before the drop from one beat to one bar.",
+    "before": "The crowd hears a rising synth line in the breakdown. Leave a breath before the drums hit again.",
+    "voice": "instrumental",
+    "aliases": [
+      "trance music",
+      "festival",
+      "edm",
+      "build up",
+      "drop"
+    ],
+    "variation": "Instrumental trance at 138 BPM. Let a wide saw synth climb over a snare roll. Cut all sound for a full bar, then return with a rolling bass and steady kick beneath the same lead.",
+    "why": "A short gap acts like a catch in the breath. A full bar asks listeners to keep counting through the silence.",
+    "fix": "If the drop feels late, shorten the gap and ask for the bass and kick to return together on beat one."
+  },
+  "drum-and-bass": {
+    "use": "A running playlist with a calm vocal over fast drums",
+    "edit": "Let the refrain occupy four bars over the same drum pattern.",
+    "before": "Keep the percussion moving at a sprint while the singer seems to have all the time in the world.",
+    "voice": "vocal",
+    "aliases": [
+      "dnb",
+      "d&b",
+      "drum n bass",
+      "liquid dnb",
+      "running",
+      "workout"
+    ],
+    "variation": "Liquid drum and bass at 172 BPM. Roll a chopped break over smooth sub bass and soft piano. Give the singer long verse lines and a four-bar refrain over a ticking ride cymbal.",
+    "why": "At this tempo, a longer phrase can bring out the half-time feel in the voice while the drums keep moving.",
+    "fix": "If the delivery turns frantic, ask the singer to hold one vowel over several snare hits and breathe before the refrain."
+  },
+  "epic-trailer": {
+    "use": "A film trailer that saves its biggest sound for the title",
+    "edit": "Separate the brass entrance from the title impact by a beat.",
+    "before": "Show a distant shape through fog, cut to black, then let the title land with a single impact.",
+    "voice": "instrumental",
+    "aliases": [
+      "cinematic",
+      "orchestral",
+      "movie trailer",
+      "epic",
+      "title reveal"
+    ],
+    "variation": "Instrumental epic trailer score at 96 BPM. Build from ticking high strings to rolling timpani. Pause for a beat. Put the low brass a beat after the title hit. End on a bass drum.",
+    "why": "An immediate chord can emphasize the cut. A late chord gives the viewer a moment to read the title before the swell.",
+    "fix": "If the opening already sounds huge, reserve the brass and bass drum exclusively for the reveal."
+  },
+  "emotional-piano": {
+    "use": "A short film reunion with room for a final line of dialogue",
+    "edit": "Give the cello the gaps between phrases instead of the piano melody.",
+    "before": "Two people recognize each other across a station. Hold back the largest gesture until they meet.",
+    "voice": "instrumental",
+    "aliases": [
+      "cinematic piano",
+      "film score",
+      "emotional",
+      "sad piano",
+      "reunion"
+    ],
+    "variation": "Instrumental cinematic piano at 68 BPM. Leave wide spaces between felt piano chords. On the reprise, a cello answers each phrase. Stop both parts before the final spoken line.",
+    "why": "An answering cello can suggest two people taking turns. Doubling joins the two sounds into one gesture.",
+    "fix": "If the score competes with the dialogue, request a shortened reprise with a damped piano ending, then check the cut against the scene."
+  },
+  "suspense": {
+    "use": "A thriller scene built around a door handle turning",
+    "edit": "Double the rate of the woodblock while the low strings stay put.",
+    "before": "Keep the tension alive through a slow push toward the door. The handle turning should be the first real shock.",
+    "voice": "instrumental",
+    "aliases": [
+      "thriller",
+      "tension",
+      "mystery",
+      "horror",
+      "sound design"
+    ],
+    "variation": "Instrumental suspense at 72 BPM. Pulse muted low strings under a faint bowed cymbal. A woodblock ticks every two beats. Cut the music dry as the handle turns.",
+    "why": "A faster tick can make the wait feel shorter without moving the scene to a faster tempo.",
+    "fix": "If the tick gives away the scare, soften its attack and omit the last tick before the cut."
+  },
+  "product-intro": {
+    "use": "A short intro for a product video or logo reveal",
+    "edit": "Place the logo chime two beats later in the last bar.",
+    "before": "We have eight seconds to show the package, open it and hold on the logo. Leave a little silence after the mark.",
+    "voice": "instrumental",
+    "aliases": [
+      "short intro",
+      "product showcase",
+      "logo sting",
+      "bumper",
+      "brand video",
+      "unboxing"
+    ],
+    "variation": "Instrumental product sting at 120 BPM in 4/4. Use a four-bar cue with marimba, snaps and muted bass. Hit one clear bell on beat three of bar four and cut the groove there.",
+    "why": "At 120 BPM two beats take one second. This gives the unboxing an extra second at the expense of the logo hold.",
+    "fix": "If the chime rings past the cut, ask for a short damped bell. Check the actual duration and trim the clip to picture."
+  },
+  "travel-vlog": {
+    "use": "A travel reel alternating street sound and singing",
+    "edit": "Strip the hook back to voices and claps.",
+    "before": "Keep the market vendors audible between shots. Save a wordless sing-along for the wide view of the harbor.",
+    "voice": "vocal",
+    "aliases": [
+      "travel vlog",
+      "travel video",
+      "vacation",
+      "reels",
+      "vlog music"
+    ],
+    "variation": "Travel pop at 112 BPM. Set a light solo verse over ukulele, bass and claps. Leave two bars for street sounds. Sing a wordless group hook over claps alone at the harbor reveal.",
+    "why": "Claps can echo the pulse of foot traffic. The lighter backing gives the change from street noise to singing a different scale.",
+    "fix": "If voices fill the market shots, specify a two-bar instrumental gap and cut to the location recording there."
+  },
+  "boss-battle": {
+    "use": "A game fight with an audible change of attack pattern",
+    "edit": "Split the long horn warning into three short calls.",
+    "before": "Signal a second attack phase clearly enough for a player watching the edge of the screen.",
+    "voice": "instrumental",
+    "aliases": [
+      "boss fight",
+      "combat",
+      "action game",
+      "video game",
+      "battle music"
+    ],
+    "variation": "Instrumental boss battle at 156 BPM. Staccato strings jab over distorted bass and floor toms. Signal phase two with three short horn calls. Keep the pulse running into the loop.",
+    "why": "The player can count a set of short attacks. A single blast leaves more space after the cue.",
+    "fix": "If combat sounds bury the warning, drop the bass for the horn entrance and audition the mix with effects enabled."
+  },
+  "fantasy-rpg": {
+    "use": "An RPG town loop for talking to merchants",
+    "edit": "Pass the flute tune to the lute for the courtyard visit.",
+    "before": "The player may spend ten minutes trading. Give the square a sense of place without announcing a grand arrival every time the music loops.",
+    "voice": "instrumental",
+    "aliases": [
+      "fantasy",
+      "role playing game",
+      "medieval",
+      "town theme",
+      "village",
+      "exploration"
+    ],
+    "variation": "Instrumental fantasy RPG at 82 BPM. Lute and frame drum keep an easy pace. The flute plays a market tune. In the courtyard, the lute takes it up. Loop back on a quiet pickup.",
+    "why": "The lute's quick decay leaves holes for dialogue. A sustained fiddle ties the two locations together.",
+    "fix": "If the loop keeps announcing its return, remove the final flourish and carry the frame drum across the join."
+  },
+  "cozy-game": {
+    "use": "A cozy farming game loop for sorting a crowded inventory",
+    "edit": "Let twice as many phrases go by between clarinet replies.",
+    "before": "Give the player a companionable little tune while leaving the sounds of planting and picking up items easy to hear.",
+    "voice": "instrumental",
+    "aliases": [
+      "cozy game",
+      "cosy game",
+      "farming sim",
+      "crafting",
+      "inventory",
+      "game loop"
+    ],
+    "variation": "Instrumental cozy game loop at 96 BPM. Kalimba skips above plucked bass and brush taps. A clarinet answers every fourth phrase. Keep the same bass pulse through the turnaround.",
+    "why": "A less frequent reply can keep the tune fresh across many passes and free up space for item sounds.",
+    "fix": "If the kalimba resembles a reward chime, lower it by an octave and soften the first hit of each phrase."
+  },
+  "meditation": {
+    "use": "A guided meditation with long stretches of spoken instruction",
+    "edit": "Space the bowl markers twice as far apart.",
+    "before": "Give the guide a gentle way to signal a new section without a drum beat or a loud change in volume.",
+    "voice": "instrumental",
+    "aliases": [
+      "guided meditation",
+      "drone",
+      "mindfulness",
+      "relaxation",
+      "yoga"
+    ],
+    "variation": "Instrumental meditation at 60 BPM. Hold a quiet harmonium drone with no drums. Let a bamboo flute breathe over it. Sound a soft bowl every sixteen bars as a marker for the guide.",
+    "why": "Longer spans let the guide finish a thought before the next cue. The drone supplies continuity between markers.",
+    "fix": "If a bright strike interrupts a sentence, ask for a softly rubbed bowl with a slow onset, then line up the cues in the edit."
+  },
+  "deep-focus": {
+    "use": "A writing session with a steady sense of motion",
+    "edit": "Move the slow change from the middle of the chord to the bass.",
+    "before": "I keep waiting for the next chorus when I write. Give me a quiet pattern with just enough movement to keep time.",
+    "voice": "instrumental",
+    "aliases": [
+      "concentration",
+      "productivity",
+      "coding",
+      "study music",
+      "work music",
+      "deep work"
+    ],
+    "variation": "Instrumental deep focus at 96 BPM. Repeat a muted electric piano figure over a soft synth pulse and brushed snare. Change one bass note every eight bars. Keep the volume level.",
+    "why": "The same small pitch change can feel larger at the bottom of a chord. Compare how often it draws your attention away from a paragraph.",
+    "fix": "If the piano develops a prominent tune, limit the upper notes to two pitches and keep their rhythm fixed."
+  },
+  "sleep": {
+    "use": "A quiet end to an evening playlist",
+    "edit": "Reverse the order in which the two acoustic sounds disappear.",
+    "before": "I want the last track to taper away without a bright final chord that calls attention back to the speakers.",
+    "voice": "instrumental",
+    "aliases": [
+      "bedtime",
+      "wind down",
+      "nighttime",
+      "relaxing ambient",
+      "calm music"
+    ],
+    "variation": "Instrumental sleep ambient at 54 BPM. Float muted piano and bowed vibraphone over a low pad. No percussion. Fade the piano after the vibraphone. Leave the pad to die away.",
+    "why": "The piano has a distinct attack. The bowed bars can blend into the pad for a less defined ending.",
+    "fix": "If the last note jumps out, request a gradual release on a held chord with no fresh attacks in the final bars."
+  },
+  "gospel": {
+    "use": "A community celebration with a refrain the room can learn",
+    "edit": "Bring the choir in while the soloist is still holding the last word.",
+    "before": "The soloist introduces a line. Leave an obvious opening for people hearing it for the first time to answer.",
+    "voice": "vocal",
+    "aliases": [
+      "gospel choir",
+      "call and response",
+      "praise",
+      "church",
+      "community singing"
+    ],
+    "variation": "Gospel at 96 BPM. Piano and organ support a solo lead with claps on two and four. Have the choir enter under the last held word. Repeat the refrain over a bass vamp.",
+    "why": "Overlapping the voices can carry energy across the handoff. A clean pause makes the turn easier for a new group to hear.",
+    "fix": "If the response becomes a wall of sound, give the choir a short unison answer and let the organ rest during it."
+  },
+  "a-cappella": {
+    "use": "A vocal group number with a surprise break",
+    "edit": "Spotlight the bass singer for the one-bar break.",
+    "before": "Five singers have no instruments on stage. Give the audience a moment to hear exactly who has been keeping the beat.",
+    "voice": "vocal",
+    "aliases": [
+      "acapella",
+      "acappella",
+      "vocal only",
+      "unaccompanied",
+      "beatbox"
+    ],
+    "variation": "A cappella at 104 BPM. Five voices only. Vocal bass and mouth percussion back a crisp solo hook with two close harmonies. Leave vocal bass alone for a bar before the final chorus.",
+    "why": "The percussion solo exposes the rhythm. A bass solo gives the group a pitch to come back to as well.",
+    "fix": "If a drum kit appears, describe the pulse as lip pops and tongue clicks and keep the vocal setting enabled."
+  },
+  "choir": {
+    "use": "A choral closing piece for a candlelit hall",
+    "edit": "Save the four-part harmony for the last appearance of the chorus.",
+    "before": "Give the room one clear melody before the parts fan out, with enough time for the hall to fall quiet at the end.",
+    "voice": "vocal",
+    "aliases": [
+      "choral",
+      "satb",
+      "four part harmony",
+      "concert choir",
+      "ceremonial"
+    ],
+    "variation": "Chamber choir at 72 BPM. Open in unison over soft organ. Let four voices spread into harmony only on the final chorus. Release the last chord together and leave a long silence.",
+    "why": "Waiting makes the first full chord a single event that can coincide with the lights going down.",
+    "fix": "If words blur in the hall, align the consonants across all four parts and shorten the organ release."
+  },
+  "bossa-nova": {
+    "use": "A café set with a conversation between singer and flute",
+    "edit": "Move the flute replies into the chorus, keeping the solo break intact.",
+    "before": "I want the singer to sound as if they are telling a private story across a table. Let the flute react to the story.",
+    "voice": "vocal",
+    "aliases": [
+      "bossa",
+      "brazilian jazz",
+      "cafe",
+      "lounge",
+      "acoustic jazz"
+    ],
+    "variation": "Bossa nova at 120 BPM. Syncopated nylon guitar chords, quiet brushes and upright bass under an easy solo vocal. Let the flute answer between chorus lines. Give it a short solo.",
+    "why": "Replies between lines turn the refrain into a dialogue. An answer after a verse gives the storyteller a longer stretch alone.",
+    "fix": "If the guitar and flute both fill the same gap, let the guitar hold a chord under the flute reply."
+  },
+  "afrobeats": {
+    "use": "An outdoor party track with a hook for friends to answer",
+    "edit": "Keep the lead on its own through both early hooks.",
+    "before": "The first verse is a private invitation. By the last chorus the whole party should be singing back.",
+    "voice": "vocal",
+    "aliases": [
+      "afropop",
+      "afro pop",
+      "afrobeats party",
+      "summer party",
+      "dance"
+    ],
+    "variation": "Afrobeats at 106 BPM. Weave muted guitar around shakers, rounded bass and a syncopated kick. Let a relaxed lead sing the invitation. Add group answers only in the last chorus.",
+    "why": "An early response teaches the phrase. Holding it back gives the final chorus a fresh crowd sound.",
+    "fix": "If the guitar hides the replies, shorten its strokes and leave the last beat of each answer free."
+  },
+  "latin-pop": {
+    "use": "A dance video with a clear cue for a partner turn",
+    "edit": "Land the brass on the movement instead of just ahead of it.",
+    "before": "Two dancers need a short, recognizable cue for a turn. Keep the singer in front for the rest of the chorus.",
+    "voice": "vocal",
+    "aliases": [
+      "latin dance",
+      "pop latino",
+      "partner dance",
+      "choreography",
+      "dance video"
+    ],
+    "variation": "Latin pop at 100 BPM. Set a nimble solo verse over nylon guitar, hand drums and electric bass. Double the chorus vocal. Place a brass accent on the turn and leave the next beat open.",
+    "why": "An early hit can cue the dancers. A simultaneous hit can underline the motion for a viewer who already sees the turn.",
+    "fix": "If the cue lands in different places, request one brass stab on the first beat of each chorus and match the choreography to that beat."
   }
 }

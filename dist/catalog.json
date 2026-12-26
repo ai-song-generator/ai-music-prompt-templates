@@ -1,0 +1,1844 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_version": "1.2.0",
+  "maintained_by": "Songbounce",
+  "templates": [
+    {
+      "id": "pop",
+      "name": "Pop",
+      "bpm_range": "105-128",
+      "moods": [
+        "uplifting",
+        "nostalgic",
+        "bittersweet",
+        "confident"
+      ],
+      "vocals": "clear lead vocal, tight stacked harmonies on chorus",
+      "instruments": [
+        "bright synth pads",
+        "punchy kick and clap",
+        "clean muted guitar",
+        "warm sub bass"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Pre-Chorus",
+        "Chorus",
+        "Verse 2",
+        "Pre-Chorus",
+        "Chorus",
+        "Bridge",
+        "Chorus"
+      ],
+      "example_prompt": "Upbeat modern pop at 118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with crisp claps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly.",
+      "use": "A hook that stands out after a quiet verse",
+      "voice": "vocal",
+      "before": "The chorus needs to feel twice as big as the verse without speeding up.",
+      "edit": "Swap the chorus claps for finger snaps and keep the stacked voices.",
+      "aliases": [
+        "modern pop",
+        "radio pop",
+        "singalong",
+        "big chorus"
+      ],
+      "variation": "118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with finger snaps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly.",
+      "why": "Claps can mark the moment the room gets bigger. Snaps keep the beat audible while giving the singers the strongest accent.",
+      "fix": "If the verse still feels as big as the hook, ask for the guitar alone behind the first vocal line.",
+      "editor": {
+        "mode": "idea",
+        "style": "Upbeat modern pop",
+        "prompt": "118 BPM. Clean muted electric guitar in the verse, rising synth pre-chorus, wide catchy chorus with crisp claps and layered vocal harmonies. Keep the verse sparse so the hook hits cleanly.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_pop#draft?mode=idea&style=Upbeat+modern+pop&prompt=118+BPM.+Clean+muted+electric+guitar+in+the+verse%2C+rising+synth+pre-chorus%2C+wide+catchy+chorus+with+crisp+claps+and+layered+vocal+harmonies.+Keep+the+verse+sparse+so+the+hook+hits+cleanly."
+    },
+    {
+      "id": "rnb-neo-soul",
+      "name": "R&B / Neo-Soul",
+      "bpm_range": "76-92",
+      "moods": [
+        "intimate",
+        "late-night",
+        "warm",
+        "reflective"
+      ],
+      "vocals": "close-mic soulful lead, gentle falsetto ad-libs, subtle backing swells",
+      "instruments": [
+        "Rhodes electric piano",
+        "deep rounded bassline",
+        "laid-back swung snare",
+        "soft vinyl crackle"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Outro"
+      ],
+      "example_prompt": "Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with light harmonies on the chorus. Leave space between phrases.",
+      "use": "A late-night conversation",
+      "voice": "vocal",
+      "before": "A quiet exchange after midnight. Give the singer time to think between lines.",
+      "edit": "Turn the backing harmonies into a humming reply at the end of each chorus line.",
+      "aliases": [
+        "r&b",
+        "rnb",
+        "rhythm and blues",
+        "neo soul",
+        "slow jam"
+      ],
+      "variation": "Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with a hummed chorus reply. Leave space between phrases.",
+      "why": "A reply puts a second voice into the spaces the lead leaves. Listen for how long each pause feels.",
+      "fix": "If the reply runs into the next line, shorten it to one held note before the next breath.",
+      "featured": true,
+      "editor": {
+        "mode": "idea",
+        "prompt": "Late-night neo-soul at 84 BPM. Warm electric piano chords, laid-back pocket drums, rounded bassline, and an intimate lead vocal with light harmonies on the chorus. Leave space between phrases.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_rnb-neo-soul#draft?mode=idea&prompt=Late-night+neo-soul+at+84+BPM.+Warm+electric+piano+chords%2C+laid-back+pocket+drums%2C+rounded+bassline%2C+and+an+intimate+lead+vocal+with+light+harmonies+on+the+chorus.+Leave+space+between+phrases."
+    },
+    {
+      "id": "kpop-synth-pop",
+      "name": "K-Pop / Synth-Pop",
+      "bpm_range": "116-134",
+      "moods": [
+        "energetic",
+        "glossy",
+        "bold",
+        "electric"
+      ],
+      "vocals": "crisp melodic lead, rhythmic talk-sing bridge, unison chorus chant",
+      "instruments": [
+        "arpeggiated analog synths",
+        "driving four-on-the-floor kick",
+        "metallic percussion",
+        "wide brass stabs"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Pre-Chorus",
+        "Chorus",
+        "Rap Break",
+        "Pre-Chorus",
+        "Chorus",
+        "Bridge",
+        "Final Chorus"
+      ],
+      "example_prompt": "Glossy synth-pop track at 126 BPM. Arpeggiated neon synths, tight electronic drums, punchy bass drop into a high-energy chorus with crisp layered vocals and a short rhythmic break.",
+      "use": "A dance break between vocal hooks",
+      "voice": "vocal",
+      "before": "Give the dancers a clear cue to change formation after the hook.",
+      "edit": "Give the dancers a full two bars of drums for the change of formation.",
+      "aliases": [
+        "k-pop",
+        "kpop",
+        "synth pop",
+        "dance break",
+        "choreography"
+      ],
+      "variation": "Glossy synth-pop track at 126 BPM. Arpeggiated neon synths, tight electronic drums, punchy bass drop into a high-energy chorus with crisp layered vocals and a two-bar drum break.",
+      "why": "A fixed length lets the group rehearse an eight-count in 4/4 and agree on a landing beat.",
+      "fix": "If the hook spills over the break, ask for a hard vocal cutoff on the last beat of the chorus.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Glossy synth-pop track at 126 BPM. Arpeggiated neon synths, tight electronic drums, punchy bass drop into a high-energy chorus with crisp layered vocals and a short rhythmic break.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_kpop-synth-pop#draft?mode=idea&prompt=Glossy+synth-pop+track+at+126+BPM.+Arpeggiated+neon+synths%2C+tight+electronic+drums%2C+punchy+bass+drop+into+a+high-energy+chorus+with+crisp+layered+vocals+and+a+short+rhythmic+break."
+    },
+    {
+      "id": "acoustic-folk",
+      "name": "Acoustic Folk",
+      "bpm_range": "82-104",
+      "moods": [
+        "gentle",
+        "autumnal",
+        "earnest",
+        "storytelling"
+      ],
+      "vocals": "natural unadorned voice, soft double-track harmony on the last chorus",
+      "instruments": [
+        "fingerpicked acoustic guitar",
+        "subtle upright bass",
+        "brushed shaker",
+        "light cello swell"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Final Chorus",
+        "Outro"
+      ],
+      "example_prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse two, and an honest close vocal with soft harmony on the final chorus.",
+      "use": "A story that builds one verse at a time",
+      "voice": "vocal",
+      "before": "A storyteller starts alone. Let someone else join in near the end.",
+      "edit": "Bring the shaker in one verse earlier. Keep the closing vocal harmony in both takes.",
+      "aliases": [
+        "folk",
+        "acoustic",
+        "singer songwriter",
+        "fingerstyle",
+        "campfire"
+      ],
+      "variation": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse one, and an honest close vocal with soft harmony on the final chorus.",
+      "why": "A late entrance marks the turn in the story. An early entrance puts the storyteller in motion from the first line.",
+      "fix": "If the shaker is hard to place, ask for a dry shaker on the offbeats and listen against the fingerpicking.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse two, and an honest close vocal with soft harmony on the final chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_acoustic-folk#draft?mode=idea&prompt=Warm+acoustic+folk+at+92+BPM.+Fingerpicked+steel-string+guitar%2C+quiet+upright+bass%2C+gentle+shaker+entering+on+verse+two%2C+and+an+honest+close+vocal+with+soft+harmony+on+the+final+chorus."
+    },
+    {
+      "id": "hip-hop-boom-bap",
+      "name": "Hip-Hop / Boom Bap",
+      "bpm_range": "86-96",
+      "moods": [
+        "grounded",
+        "witty",
+        "gritty",
+        "confident"
+      ],
+      "vocals": "rhythmic articulated rap flow, clear breath pauses every four bars",
+      "instruments": [
+        "dusty chopped piano loop",
+        "punchy boom bap kick and snare",
+        "warm upright bass",
+        "vinyl texture"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Hook",
+        "Verse 2",
+        "Hook",
+        "Outro"
+      ],
+      "example_prompt": "Classic boom bap hip-hop at 90 BPM. Dusty jazzy piano loop, heavy crisp snare, deep bassline, and clear storytelling rap vocals with room to breathe between bars.",
+      "use": "A verse with room for a punch line",
+      "voice": "vocal",
+      "before": "I want the last word of each joke to land before the next line starts.",
+      "edit": "Give the rapper one beat of silence at the end of every fourth bar.",
+      "aliases": [
+        "rap",
+        "rap beat",
+        "hip hop",
+        "hiphop",
+        "boom bap",
+        "storytelling rap",
+        "bars"
+      ],
+      "variation": "Classic boom bap hip-hop at 90 BPM. Dusty jazzy piano loop, heavy crisp snare, deep bassline, and clear storytelling rap vocals with a one-beat rest every fourth bar.",
+      "why": "A predictable gap gives the audience time to catch a punch line while the piano keeps the count.",
+      "fix": "If the rapper fills the gap with ad-libs, request a piano-only beat and shorten the line leading into it.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Classic boom bap hip-hop at 90 BPM. Dusty jazzy piano loop, heavy crisp snare, deep bassline, and clear storytelling rap vocals with room to breathe between bars.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_hip-hop-boom-bap#draft?mode=idea&prompt=Classic+boom+bap+hip-hop+at+90+BPM.+Dusty+jazzy+piano+loop%2C+heavy+crisp+snare%2C+deep+bassline%2C+and+clear+storytelling+rap+vocals+with+room+to+breathe+between+bars."
+    },
+    {
+      "id": "country-pop",
+      "name": "Country Pop",
+      "bpm_range": "96-116",
+      "moods": [
+        "road-trip",
+        "warm",
+        "hopeful",
+        "nostalgic"
+      ],
+      "vocals": "storytelling lead vocal with light twang, anthemic group harmony in chorus",
+      "instruments": [
+        "strummed acoustic guitar",
+        "pedal steel accents",
+        "steady live drums",
+        "clean twangy electric guitar"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Guitar Solo",
+        "Chorus"
+      ],
+      "example_prompt": "Sunset country pop at 106 BPM. Open acoustic strumming, subtle pedal steel fills, driving live snare, and a warm storytelling vocal that opens up into a wide sing-along chorus.",
+      "use": "A road-trip sing-along",
+      "voice": "vocal",
+      "before": "A driver starts the story and the whole car joins in at the chorus.",
+      "edit": "Have the pedal steel answer each sung line.",
+      "aliases": [
+        "country",
+        "road trip",
+        "sing along",
+        "americana"
+      ],
+      "variation": "Sunset country pop at 106 BPM. Open acoustic strumming, pedal steel after each line, driving live snare, and a warm storytelling vocal that opens up into a wide sing-along chorus.",
+      "why": "The gaps in the story become a second part that a passenger can hum before the chorus arrives.",
+      "fix": "If the steel competes with the words, limit each reply to a single bent note on the last beat.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Sunset country pop at 106 BPM. Open acoustic strumming, subtle pedal steel fills, driving live snare, and a warm storytelling vocal that opens up into a wide sing-along chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_country-pop#draft?mode=idea&prompt=Sunset+country+pop+at+106+BPM.+Open+acoustic+strumming%2C+subtle+pedal+steel+fills%2C+driving+live+snare%2C+and+a+warm+storytelling+vocal+that+opens+up+into+a+wide+sing-along+chorus."
+    },
+    {
+      "id": "indie-rock",
+      "name": "Indie Rock",
+      "bpm_range": "118-140",
+      "moods": [
+        "driving",
+        "wistful",
+        "youthful",
+        "restless"
+      ],
+      "vocals": "slightly raw conversational lead, soaring octave chorus vocal",
+      "instruments": [
+        "jangly reverbed guitars",
+        "melodic pick-played bass",
+        "energetic live drum kit",
+        "subtle tambourine"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Instrumental Break",
+        "Final Chorus"
+      ],
+      "example_prompt": "Driving indie rock at 128 BPM. Bright reverbed guitars, melodic bassline, live punchy drums, and a candid vocal that starts intimate in the verse and opens up across a wide guitar chorus.",
+      "use": "An intimate verse that opens into a full band",
+      "voice": "vocal",
+      "before": "Start like a message to one friend and finish like a roomful of people.",
+      "edit": "Replace the moving bass melody with repeated roots underneath the guitars.",
+      "aliases": [
+        "alternative rock",
+        "guitar band",
+        "alt rock",
+        "band"
+      ],
+      "variation": "Driving indie rock at 128 BPM. Bright reverbed guitars, pulsing bass on root notes, live punchy drums, and a candid vocal that starts intimate in the verse and opens up across a wide guitar chorus.",
+      "why": "Fewer competing melodies can make a conversational verse easier to follow. Listen for a change in the pull toward the hook.",
+      "fix": "If the verse loses momentum, put a short bass pickup just before each chord change.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Driving indie rock at 128 BPM. Bright reverbed guitars, melodic bassline, live punchy drums, and a candid vocal that starts intimate in the verse and opens up across a wide guitar chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_indie-rock#draft?mode=idea&prompt=Driving+indie+rock+at+128+BPM.+Bright+reverbed+guitars%2C+melodic+bassline%2C+live+punchy+drums%2C+and+a+candid+vocal+that+starts+intimate+in+the+verse+and+opens+up+across+a+wide+guitar+chorus."
+    },
+    {
+      "id": "lofi-instrumental",
+      "name": "Lo-Fi Instrumental",
+      "bpm_range": "68-82",
+      "moods": [
+        "calm",
+        "focused",
+        "cozy",
+        "rainy"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "mellow jazz guitar chords",
+        "soft dusty Rhodes",
+        "relaxed low-passed drums",
+        "gentle rain ambience"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Loop A",
+        "Loop B",
+        "Break",
+        "Loop A",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar melody, warm low-passed boom bap drums, and light tape hiss.",
+      "use": "A study loop with no words",
+      "voice": "instrumental",
+      "before": "Something quiet to read to, with a tune I can follow and no words.",
+      "edit": "Trade the guitar tune for quiet chord strokes.",
+      "aliases": [
+        "lo-fi",
+        "lofi",
+        "lo fi",
+        "chillhop",
+        "study beats",
+        "reading"
+      ],
+      "variation": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar chords, warm low-passed boom bap drums, and light tape hiss.",
+      "why": "A recurring melody gives the ear something to follow. Chords let the listener glance away from the music and back to the page.",
+      "fix": "If the two chord parts sound crowded, move the guitar above the Rhodes and have it play only on beat four.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental lo-fi hip-hop beat at 74 BPM. No vocals. Soft Rhodes seventh chords, muted jazz guitar melody, warm low-passed boom bap drums, and light tape hiss."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_lofi-instrumental#draft?mode=idea&instrumental=true&prompt=Instrumental+lo-fi+hip-hop+beat+at+74+BPM.+No+vocals.+Soft+Rhodes+seventh+chords%2C+muted+jazz+guitar+melody%2C+warm+low-passed+boom+bap+drums%2C+and+light+tape+hiss."
+    },
+    {
+      "id": "jazz-podcast",
+      "name": "Small Combo Jazz",
+      "bpm_range": "80-100",
+      "moods": [
+        "warm",
+        "curious",
+        "relaxed"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "brushed snare",
+        "upright bass",
+        "muted trumpet",
+        "piano"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Theme",
+        "Break",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then a short muted trumpet call. Drop the horn under the host and let soft piano chords mark each new phrase.",
+      "use": "A podcast intro that leaves room for speech",
+      "voice": "instrumental",
+      "before": "Give the show a short signature and get out of the way when the host starts.",
+      "edit": "Shrink the trumpet call to one note after the two opening bars.",
+      "aliases": [
+        "podcast",
+        "spoken word",
+        "talk show",
+        "broadcast",
+        "combo jazz"
+      ],
+      "variation": "Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then one muted trumpet note. Drop the horn under the host and let soft piano chords mark each new phrase.",
+      "why": "A single note gives the host a clear cue to begin. A longer call leaves more room for the show to establish its identity.",
+      "fix": "If the opening line gets lost, record a scratch introduction and cut the trumpet just before the first syllable.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental jazz intro at 88 BPM. Two bars of brushed snare and upright bass, then a short muted trumpet call. Drop the horn under the host and let soft piano chords mark each new phrase."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_jazz-podcast#draft?mode=idea&instrumental=true&prompt=Instrumental+jazz+intro+at+88+BPM.+Two+bars+of+brushed+snare+and+upright+bass%2C+then+a+short+muted+trumpet+call.+Drop+the+horn+under+the+host+and+let+soft+piano+chords+mark+each+new+phrase."
+    },
+    {
+      "id": "ambient-documentary",
+      "name": "Ambient Documentary",
+      "bpm_range": "60-76",
+      "moods": [
+        "suspended",
+        "reflective",
+        "fragile"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "felt piano",
+        "bowed glass",
+        "low strings"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Theme",
+        "Interlude",
+        "Reprise",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental ambient score at 66 BPM. Space felt piano strikes over a bowed glass drone. Let low strings enter as the archive footage fades, then leave one piano note ringing into silence.",
+      "use": "A documentary transition from archive to present",
+      "voice": "instrumental",
+      "before": "An old photograph dissolves into the same street today. Give the cut a quiet sense of time passing.",
+      "edit": "Hold the strings back until the first present-day shot is already on screen.",
+      "aliases": [
+        "documentary",
+        "archive",
+        "film transition",
+        "atmospheric score"
+      ],
+      "variation": "Instrumental ambient score at 66 BPM. Space felt piano strikes over a bowed glass drone. Let low strings enter after the archive footage fades, then leave one piano note ringing into silence.",
+      "why": "The glass drone bridges the pictures. A later string entrance lets the audience notice the new street before the music reacts.",
+      "fix": "If the dissolve feels too dramatic, bring in just one low bowed instrument and keep it at the level of the drone.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental ambient score at 66 BPM. Space felt piano strikes over a bowed glass drone. Let low strings enter as the archive footage fades, then leave one piano note ringing into silence."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_ambient-documentary#draft?mode=idea&instrumental=true&prompt=Instrumental+ambient+score+at+66+BPM.+Space+felt+piano+strikes+over+a+bowed+glass+drone.+Let+low+strings+enter+as+the+archive+footage+fades%2C+then+leave+one+piano+note+ringing+into+silence."
+    },
+    {
+      "id": "chiptune-puzzle",
+      "name": "Puzzle Chiptune",
+      "bpm_range": "90-112",
+      "moods": [
+        "playful",
+        "focused",
+        "curious"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "square wave lead",
+        "triangle bass",
+        "noise percussion"
+      ],
+      "recommended_structure": [
+        "Loop A",
+        "Loop B",
+        "Loop A"
+      ],
+      "example_prompt": "Instrumental chiptune at 104 BPM. Set a clipped square wave tune against a bouncing triangle bass. Trade the tune for soft noise clicks in loop B. End on a pickup into loop A with no fade.",
+      "use": "A puzzle game loop for long turns",
+      "voice": "instrumental",
+      "before": "Keep a player company while they think. The restart should feel like the next turn.",
+      "edit": "Remove the pickup and leave a small rest at the join.",
+      "aliases": [
+        "8-bit",
+        "8bit",
+        "retro game",
+        "puzzle",
+        "chip music"
+      ],
+      "variation": "Instrumental chiptune at 104 BPM. Set a clipped square wave tune against a bouncing triangle bass. Trade the tune for soft noise clicks in loop B. Leave a short rest before loop A. No fade.",
+      "why": "A pickup pulls the listener into the restart. A rest may make each pass feel like a new puzzle turn.",
+      "fix": "If the seam catches your ear, place two copies end to end and check the bass pulse across the join before shortening the rest.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental chiptune at 104 BPM. Set a clipped square wave tune against a bouncing triangle bass. Trade the tune for soft noise clicks in loop B. End on a pickup into loop A with no fade."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_chiptune-puzzle#draft?mode=idea&instrumental=true&prompt=Instrumental+chiptune+at+104+BPM.+Set+a+clipped+square+wave+tune+against+a+bouncing+triangle+bass.+Trade+the+tune+for+soft+noise+clicks+in+loop+B.+End+on+a+pickup+into+loop+A+with+no+fade."
+    },
+    {
+      "id": "breakbeat-sport",
+      "name": "Sports Breakbeat",
+      "bpm_range": "150-174",
+      "moods": [
+        "driving",
+        "urgent",
+        "kinetic"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "chopped drums",
+        "sub bass",
+        "brass stabs"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Theme",
+        "Break",
+        "Reprise",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental breakbeat at 164 BPM. Chop a live drum groove over a steady sub bass. Cut to a single kick for the slow motion replay, then bring the full break back with short brass stabs.",
+      "use": "A sports highlight reel with a replay",
+      "voice": "instrumental",
+      "before": "Make the replay hang in the air and bring the crowd back on the landing.",
+      "edit": "Give the slow-motion replay a second kick before the break returns.",
+      "aliases": [
+        "sports",
+        "highlights",
+        "action replay",
+        "slow motion",
+        "breakbeats"
+      ],
+      "variation": "Instrumental breakbeat at 164 BPM. Chop a live drum groove over a steady sub bass. Cut to two kicks for the slow motion replay, then bring the full break back with short brass stabs.",
+      "why": "Two impacts can mark the takeoff and the apex separately. A single hit leaves a longer suspended moment.",
+      "fix": "If the brass lands before the picture does, align the returning snare with the landing and trim the replay section to fit.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental breakbeat at 164 BPM. Chop a live drum groove over a steady sub bass. Cut to a single kick for the slow motion replay, then bring the full break back with short brass stabs."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_breakbeat-sport#draft?mode=idea&instrumental=true&prompt=Instrumental+breakbeat+at+164+BPM.+Chop+a+live+drum+groove+over+a+steady+sub+bass.+Cut+to+a+single+kick+for+the+slow+motion+replay%2C+then+bring+the+full+break+back+with+short+brass+stabs."
+    },
+    {
+      "id": "chamber-waltz",
+      "name": "Chamber Waltz",
+      "bpm_range": "78-96",
+      "moods": [
+        "gentle",
+        "warm",
+        "ceremonial"
+      ],
+      "vocals": "none (instrumental only)",
+      "instruments": [
+        "pizzicato cello",
+        "viola",
+        "violin",
+        "harp"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Theme",
+        "Interlude",
+        "Reprise",
+        "Coda"
+      ],
+      "example_prompt": "Instrumental chamber waltz at 84 BPM in 3/4. Put plucked cello on beat one and soft viola chords on two and three. Let a solo violin rise over the repeat and close on one unhurried harp roll.",
+      "use": "A wedding entrance with a clear walking pulse",
+      "voice": "instrumental",
+      "before": "Give two people a steady pace down the aisle and a gentle place to stop.",
+      "edit": "Close the entrance on a single soft harp chord instead of a roll.",
+      "aliases": [
+        "waltz",
+        "wedding",
+        "bridal",
+        "processional",
+        "aisle"
+      ],
+      "variation": "Instrumental chamber waltz at 84 BPM in 3/4. Put plucked cello on beat one and soft viola chords on two and three. Let a solo violin rise over the repeat and close on one short harp chord.",
+      "why": "A chord gives the couple one instant to stop on. A roll spreads the arrival over the last step.",
+      "fix": "If the walkers hurry into the second beat, accent the plucked cello and soften both viola strokes.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental chamber waltz at 84 BPM in 3/4. Put plucked cello on beat one and soft viola chords on two and three. Let a solo violin rise over the repeat and close on one unhurried harp roll."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_chamber-waltz#draft?mode=idea&instrumental=true&prompt=Instrumental+chamber+waltz+at+84+BPM+in+3%2F4.+Put+plucked+cello+on+beat+one+and+soft+viola+chords+on+two+and+three.+Let+a+solo+violin+rise+over+the+repeat+and+close+on+one+unhurried+harp+roll."
+    },
+    {
+      "id": "disco-funk",
+      "name": "Disco Funk",
+      "bpm_range": "108-122",
+      "moods": [
+        "playful",
+        "confident",
+        "bright"
+      ],
+      "vocals": "low rhythmic lead with short group replies",
+      "instruments": [
+        "octave bass",
+        "dry guitar",
+        "handclaps",
+        "strings"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Break",
+        "Final Chorus"
+      ],
+      "example_prompt": "Disco funk at 114 BPM. Lock octave bass to a dry guitar chop. Have a low lead ask short questions and a group answer over handclaps. Strip back to bass alone before strings lift the final chorus.",
+      "use": "A dance class with call and response",
+      "voice": "vocal",
+      "before": "I need short vocal cues the class can answer without missing a step.",
+      "edit": "Put every group answer on the first beat.",
+      "aliases": [
+        "funk",
+        "disco",
+        "dance class",
+        "call and response",
+        "fitness"
+      ],
+      "variation": "Disco funk at 114 BPM. Lock octave bass to a dry guitar chop. Have a low lead ask short questions and a group reply on beat one to claps. Strip back to bass alone before strings lift the final chorus.",
+      "why": "The class can land the answer and the first step of a move together, even during a change of direction.",
+      "fix": "If the question crowds the answer, limit the lead to beats one and two of the previous bar. Let the group breathe on three and four.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Disco funk at 114 BPM. Lock octave bass to a dry guitar chop. Have a low lead ask short questions and a group answer over handclaps. Strip back to bass alone before strings lift the final chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_disco-funk#draft?mode=idea&prompt=Disco+funk+at+114+BPM.+Lock+octave+bass+to+a+dry+guitar+chop.+Have+a+low+lead+ask+short+questions+and+a+group+answer+over+handclaps.+Strip+back+to+bass+alone+before+strings+lift+the+final+chorus."
+    },
+    {
+      "id": "folk-duet",
+      "name": "Folk Duet",
+      "bpm_range": "72-88",
+      "moods": [
+        "wistful",
+        "intimate",
+        "hopeful"
+      ],
+      "vocals": "two distinct solo voices, unison chorus, two-part harmony at the end",
+      "instruments": [
+        "nylon string guitar",
+        "accordion",
+        "upright bass"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Final Chorus",
+        "Outro"
+      ],
+      "example_prompt": "Folk duet at 80 BPM. Give each singer a verse over nylon string guitar. Add a soft accordion between voices and upright bass when they meet in unison. Split into harmony on the final chorus.",
+      "use": "A farewell song from two points of view",
+      "voice": "vocal",
+      "before": "Two friends remember the same departure differently. Let them find common ground near the end.",
+      "edit": "Keep both singers on the same notes all the way through the last chorus.",
+      "aliases": [
+        "duet",
+        "two singers",
+        "two voices",
+        "harmony",
+        "farewell"
+      ],
+      "variation": "Folk duet at 80 BPM. Give each singer a verse over nylon string guitar. Add a soft accordion between voices and upright bass when they meet in unison. Stay in unison on the final chorus.",
+      "why": "Unison can suggest a shared memory. A split into harmony can leave room for two interpretations of the same goodbye.",
+      "fix": "If the verses sound like one person, ask for a low, dry first voice and a higher, airy second voice.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Folk duet at 80 BPM. Give each singer a verse over nylon string guitar. Add a soft accordion between voices and upright bass when they meet in unison. Split into harmony on the final chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_folk-duet#draft?mode=idea&prompt=Folk+duet+at+80+BPM.+Give+each+singer+a+verse+over+nylon+string+guitar.+Add+a+soft+accordion+between+voices+and+upright+bass+when+they+meet+in+unison.+Split+into+harmony+on+the+final+chorus."
+    },
+    {
+      "id": "garage-pop",
+      "name": "UK Garage Pop",
+      "bpm_range": "126-138",
+      "moods": [
+        "restless",
+        "electric",
+        "light"
+      ],
+      "vocals": "breathy syncopated lead, short hook with space for a bass reply",
+      "instruments": [
+        "skipping kick",
+        "rim clicks",
+        "electric piano",
+        "sub bass"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Pre-Chorus",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Outro"
+      ],
+      "example_prompt": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a sliding sub bass answers the hook.",
+      "use": "A night ride montage with a vocal hook",
+      "voice": "vocal",
+      "before": "Keep the bike moving through quiet streets. Let the skyline reveal have its own sound.",
+      "edit": "Replace the bass slide with a short, sharply defined reply.",
+      "aliases": [
+        "ukg",
+        "uk garage",
+        "two step",
+        "2-step",
+        "night ride"
+      ],
+      "variation": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a clipped sub bass answers the hook.",
+      "why": "A slide stretches the reveal across a shot. A clipped reply gives the editor a point to cut on.",
+      "fix": "If the reply is hard to hear on a phone, double just the start of the bass note with a quiet plucked synth.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "UK garage pop at 132 BPM. Tuck a breathy lead between skipping kicks and rim clicks. Hold electric piano chords through the pre-chorus, then drop the keys as a sliding sub bass answers the hook.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_garage-pop#draft?mode=idea&prompt=UK+garage+pop+at+132+BPM.+Tuck+a+breathy+lead+between+skipping+kicks+and+rim+clicks.+Hold+electric+piano+chords+through+the+pre-chorus%2C+then+drop+the+keys+as+a+sliding+sub+bass+answers+the+hook."
+    },
+    {
+      "id": "dream-pop",
+      "name": "Dream Pop",
+      "bpm_range": "76-94",
+      "moods": [
+        "weightless",
+        "wistful",
+        "hazy"
+      ],
+      "vocals": "hushed lead with a second voice on the last word of each chorus line",
+      "instruments": [
+        "tremolo guitar",
+        "slow drums",
+        "sustained synth pad"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Instrumental Break",
+        "Final Chorus"
+      ],
+      "example_prompt": "Dream pop at 86 BPM. Brush a tremolo guitar across a soft synth pad and slow drums. Keep the verse vocal close. Double the last word of each chorus line in a whisper.",
+      "use": "A bedroom window scene that slips into a daydream",
+      "voice": "vocal",
+      "before": "A commuter imagines the city floating away. I want to hear the exact moment the street goes quiet.",
+      "edit": "Shift the whisper from the end of each line to the beginning.",
+      "aliases": [
+        "dream pop",
+        "dreampop",
+        "hazy guitar",
+        "daydream",
+        "whispered vocals"
+      ],
+      "variation": "Dream pop at 86 BPM. Brush a tremolo guitar across a soft synth pad and slow drums. Keep the verse vocal close. Double the first word of each chorus line in a whisper.",
+      "why": "A trailing voice can blur into the next chord. An opening double draws attention to the start of a thought.",
+      "fix": "If the words dissolve into the pad, ask for dry lead vocals and put the long reverb on the guitar alone.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Dream pop at 86 BPM. Brush a tremolo guitar across a soft synth pad and slow drums. Keep the verse vocal close. Double the last word of each chorus line in a whisper.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_dream-pop#draft?mode=idea&prompt=Dream+pop+at+86+BPM.+Brush+a+tremolo+guitar+across+a+soft+synth+pad+and+slow+drums.+Keep+the+verse+vocal+close.+Double+the+last+word+of+each+chorus+line+in+a+whisper."
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "bpm_range": "98-118",
+      "moods": [
+        "neon",
+        "urgent",
+        "nostalgic"
+      ],
+      "vocals": "low solo verse with a sustained high chorus",
+      "instruments": [
+        "sequenced bass",
+        "gated snare",
+        "analog synth lead",
+        "drum machine"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Pre-Chorus",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Outro"
+      ],
+      "example_prompt": "Vocal synthwave at 108 BPM. Run a pulsing bass under gated snare hits and a low solo verse. At the soaring chorus, play the lead synth an octave above the vocal.",
+      "use": "A night drive through a tunnel into open sky",
+      "voice": "vocal",
+      "before": "The camera clears the tunnel at the first chorus. Give that cut a change of altitude.",
+      "edit": "Move the synth from above the singer to below the singer.",
+      "aliases": [
+        "synth wave",
+        "retrowave",
+        "retro pop",
+        "80s",
+        "night drive"
+      ],
+      "variation": "Vocal synthwave at 108 BPM. Run a pulsing bass under gated snare hits and a low solo verse. At the soaring chorus, play the lead synth an octave below the vocal.",
+      "why": "Register changes the perceived height of the hook even when both parts follow the same tune.",
+      "fix": "If the lower line collides with the bass, let the synth answer only during the gaps in the bass pattern.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Vocal synthwave at 108 BPM. Run a pulsing bass under gated snare hits and a low solo verse. At the soaring chorus, play the lead synth an octave above the vocal.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_synthwave#draft?mode=idea&prompt=Vocal+synthwave+at+108+BPM.+Run+a+pulsing+bass+under+gated+snare+hits+and+a+low+solo+verse.+At+the+soaring+chorus%2C+play+the+lead+synth+an+octave+above+the+vocal."
+    },
+    {
+      "id": "bedroom-pop",
+      "name": "Bedroom Pop",
+      "bpm_range": "80-104",
+      "moods": [
+        "shy",
+        "homespun",
+        "tender"
+      ],
+      "vocals": "quiet dry lead and a deliberately uneven double",
+      "instruments": [
+        "clean electric guitar",
+        "desk taps",
+        "cassette keys"
+      ],
+      "recommended_structure": [
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Outro"
+      ],
+      "example_prompt": "Bedroom pop at 94 BPM. Use desk taps, clean electric guitar and wobbly cassette keys behind a soft dry vocal. Double just the hook ending with a loose second take.",
+      "use": "A homemade voice memo for a friend moving away",
+      "voice": "vocal",
+      "before": "Keep the small sounds of a room in the recording. I want the chorus to feel like a second take on the same phone.",
+      "edit": "Start the double on the first word of the hook instead of the last few.",
+      "aliases": [
+        "bedroom",
+        "diy",
+        "home recording",
+        "voice memo",
+        "indie pop"
+      ],
+      "variation": "Bedroom pop at 94 BPM. Use desk taps, clean electric guitar and wobbly cassette keys behind a soft dry vocal. Double the entire hook with a loose second take.",
+      "why": "A longer double can make the chorus feel fuller while keeping the same small collection of instruments.",
+      "fix": "If the double obscures the words, have the second voice hum the tune while the lead carries the consonants.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Bedroom pop at 94 BPM. Use desk taps, clean electric guitar and wobbly cassette keys behind a soft dry vocal. Double just the hook ending with a loose second take.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_bedroom-pop#draft?mode=idea&prompt=Bedroom+pop+at+94+BPM.+Use+desk+taps%2C+clean+electric+guitar+and+wobbly+cassette+keys+behind+a+soft+dry+vocal.+Double+just+the+hook+ending+with+a+loose+second+take."
+    },
+    {
+      "id": "house",
+      "name": "Vocal House",
+      "bpm_range": "118-128",
+      "moods": [
+        "buoyant",
+        "sunny",
+        "propulsive"
+      ],
+      "vocals": "short solo hook repeated over a club groove",
+      "instruments": [
+        "house kick",
+        "offbeat open hat",
+        "piano stabs",
+        "bass"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Hook",
+        "Instrumental Break",
+        "Hook",
+        "Outro"
+      ],
+      "example_prompt": "Vocal house at 124 BPM. Four kicks per bar, offbeat hats and clipped piano chords. Repeat a short sung hook over a springy bass. End with eight bars of drums alone.",
+      "use": "A rooftop DJ set with room to mix in the next record",
+      "voice": "vocal",
+      "before": "Give the crowd a phrase they can join halfway through, then leave a clean exit for the DJ.",
+      "edit": "Double the length of the drum outro.",
+      "aliases": [
+        "house music",
+        "piano house",
+        "dancefloor",
+        "dj set",
+        "club"
+      ],
+      "variation": "Vocal house at 124 BPM. Four kicks per bar, offbeat hats and clipped piano chords. Repeat a short sung hook over a springy bass. End with sixteen bars of drums alone.",
+      "why": "A longer stretch of the same beat gives the incoming bassline time to settle before the next vocal enters.",
+      "fix": "If the singer returns over the exit, specify a final vocal cutoff at the last hook and count the clean bars before mixing.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Vocal house at 124 BPM. Four kicks per bar, offbeat hats and clipped piano chords. Repeat a short sung hook over a springy bass. End with eight bars of drums alone.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_house#draft?mode=idea&prompt=Vocal+house+at+124+BPM.+Four+kicks+per+bar%2C+offbeat+hats+and+clipped+piano+chords.+Repeat+a+short+sung+hook+over+a+springy+bass.+End+with+eight+bars+of+drums+alone."
+    },
+    {
+      "id": "techno",
+      "name": "Dub Techno",
+      "bpm_range": "122-136",
+      "moods": [
+        "hypnotic",
+        "nocturnal",
+        "spacious"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "deep kick",
+        "filtered synth chord",
+        "closed hats",
+        "tape delay"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Groove",
+        "Break",
+        "Groove",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental dub techno at 128 BPM. Keep a deep kick and closed hats steady. Send one filtered chord to a quarter-note delay. Open the filter one notch every eight bars.",
+      "use": "A late club set built around one changing echo",
+      "voice": "instrumental",
+      "before": "Give a dancer something new to follow halfway through a long groove without introducing a second tune.",
+      "edit": "Change the echo spacing while holding the filter movement steady.",
+      "aliases": [
+        "techno",
+        "dub",
+        "minimal techno",
+        "warehouse",
+        "four on the floor"
+      ],
+      "variation": "Instrumental dub techno at 128 BPM. Keep a deep kick and closed hats steady. Send one filtered chord to a dotted eighth-note delay. Open the filter one notch every eight bars.",
+      "why": "Quarter notes land with the pulse. A dotted eighth lets the echo move across the beats before the pattern lines up again.",
+      "fix": "If the echoes fill every space, ask for only two quiet repeats after each chord.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental dub techno at 128 BPM. Keep a deep kick and closed hats steady. Send one filtered chord to a quarter-note delay. Open the filter one notch every eight bars."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_techno#draft?mode=idea&instrumental=true&prompt=Instrumental+dub+techno+at+128+BPM.+Keep+a+deep+kick+and+closed+hats+steady.+Send+one+filtered+chord+to+a+quarter-note+delay.+Open+the+filter+one+notch+every+eight+bars."
+    },
+    {
+      "id": "trance",
+      "name": "Uplifting Trance",
+      "bpm_range": "132-144",
+      "moods": [
+        "euphoric",
+        "expansive",
+        "bright"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "rolling bass",
+        "layered saw synths",
+        "kick",
+        "snare roll"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Build",
+        "Breakdown",
+        "Rise",
+        "Drop",
+        "Outro"
+      ],
+      "example_prompt": "Instrumental trance at 138 BPM. Let a wide saw synth climb over a snare roll. Cut all sound for one beat, then return with a rolling bass and steady kick beneath the same lead.",
+      "use": "A festival peak with an unmistakable return of the beat",
+      "voice": "instrumental",
+      "before": "The crowd hears a rising synth line in the breakdown. Leave a breath before the drums hit again.",
+      "edit": "Stretch the silence before the drop from one beat to one bar.",
+      "aliases": [
+        "trance music",
+        "festival",
+        "edm",
+        "build up",
+        "drop"
+      ],
+      "variation": "Instrumental trance at 138 BPM. Let a wide saw synth climb over a snare roll. Cut all sound for a full bar, then return with a rolling bass and steady kick beneath the same lead.",
+      "why": "A short gap acts like a catch in the breath. A full bar asks listeners to keep counting through the silence.",
+      "fix": "If the drop feels late, shorten the gap and ask for the bass and kick to return together on beat one.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental trance at 138 BPM. Let a wide saw synth climb over a snare roll. Cut all sound for one beat, then return with a rolling bass and steady kick beneath the same lead."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_trance#draft?mode=idea&instrumental=true&prompt=Instrumental+trance+at+138+BPM.+Let+a+wide+saw+synth+climb+over+a+snare+roll.+Cut+all+sound+for+one+beat%2C+then+return+with+a+rolling+bass+and+steady+kick+beneath+the+same+lead."
+    },
+    {
+      "id": "drum-and-bass",
+      "name": "Liquid Drum & Bass",
+      "bpm_range": "168-178",
+      "moods": [
+        "flowing",
+        "luminous",
+        "restless"
+      ],
+      "vocals": "long soulful phrases with a short sung refrain",
+      "instruments": [
+        "chopped break",
+        "sub bass",
+        "soft piano",
+        "ride cymbal"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Instrumental Break",
+        "Verse 2",
+        "Final Chorus"
+      ],
+      "example_prompt": "Liquid drum and bass at 172 BPM. Roll a chopped break over smooth sub bass and soft piano. Give the singer long verse lines and a two-bar refrain over a ticking ride cymbal.",
+      "use": "A running playlist with a calm vocal over fast drums",
+      "voice": "vocal",
+      "before": "Keep the percussion moving at a sprint while the singer seems to have all the time in the world.",
+      "edit": "Let the refrain occupy four bars over the same drum pattern.",
+      "aliases": [
+        "dnb",
+        "d&b",
+        "drum n bass",
+        "liquid dnb",
+        "running",
+        "workout"
+      ],
+      "variation": "Liquid drum and bass at 172 BPM. Roll a chopped break over smooth sub bass and soft piano. Give the singer long verse lines and a four-bar refrain over a ticking ride cymbal.",
+      "why": "At this tempo, a longer phrase can bring out the half-time feel in the voice while the drums keep moving.",
+      "fix": "If the delivery turns frantic, ask the singer to hold one vowel over several snare hits and breathe before the refrain.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Liquid drum and bass at 172 BPM. Roll a chopped break over smooth sub bass and soft piano. Give the singer long verse lines and a two-bar refrain over a ticking ride cymbal.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_drum-and-bass#draft?mode=idea&prompt=Liquid+drum+and+bass+at+172+BPM.+Roll+a+chopped+break+over+smooth+sub+bass+and+soft+piano.+Give+the+singer+long+verse+lines+and+a+two-bar+refrain+over+a+ticking+ride+cymbal."
+    },
+    {
+      "id": "epic-trailer",
+      "name": "Epic Trailer",
+      "bpm_range": "84-112",
+      "moods": [
+        "heroic",
+        "ominous",
+        "vast"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "low brass",
+        "timpani",
+        "high strings",
+        "bass drum"
+      ],
+      "recommended_structure": [
+        "Teaser",
+        "Build",
+        "Pause",
+        "Reveal",
+        "Sting"
+      ],
+      "example_prompt": "Instrumental epic trailer score at 96 BPM. Build from ticking high strings to rolling timpani. Pause for a beat. Put the low brass on the title hit. End on a bass drum.",
+      "use": "A film trailer that saves its biggest sound for the title",
+      "voice": "instrumental",
+      "before": "Show a distant shape through fog, cut to black, then let the title land with a single impact.",
+      "edit": "Separate the brass entrance from the title impact by a beat.",
+      "aliases": [
+        "cinematic",
+        "orchestral",
+        "movie trailer",
+        "epic",
+        "title reveal"
+      ],
+      "variation": "Instrumental epic trailer score at 96 BPM. Build from ticking high strings to rolling timpani. Pause for a beat. Put the low brass a beat after the title hit. End on a bass drum.",
+      "why": "An immediate chord can emphasize the cut. A late chord gives the viewer a moment to read the title before the swell.",
+      "fix": "If the opening already sounds huge, reserve the brass and bass drum exclusively for the reveal.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental epic trailer score at 96 BPM. Build from ticking high strings to rolling timpani. Pause for a beat. Put the low brass on the title hit. End on a bass drum."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_epic-trailer#draft?mode=idea&instrumental=true&prompt=Instrumental+epic+trailer+score+at+96+BPM.+Build+from+ticking+high+strings+to+rolling+timpani.+Pause+for+a+beat.+Put+the+low+brass+on+the+title+hit.+End+on+a+bass+drum."
+    },
+    {
+      "id": "emotional-piano",
+      "name": "Emotional Piano",
+      "bpm_range": "56-76",
+      "moods": [
+        "reflective",
+        "bittersweet",
+        "restrained"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "felt piano",
+        "solo cello"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Theme",
+        "Pause",
+        "Reprise",
+        "Coda"
+      ],
+      "example_prompt": "Instrumental cinematic piano at 68 BPM. Leave wide spaces between felt piano chords. On the reprise, a cello doubles the top notes. Stop both parts before the final spoken line.",
+      "use": "A short film reunion with room for a final line of dialogue",
+      "voice": "instrumental",
+      "before": "Two people recognize each other across a station. Hold back the largest gesture until they meet.",
+      "edit": "Give the cello the gaps between phrases instead of the piano melody.",
+      "aliases": [
+        "cinematic piano",
+        "film score",
+        "emotional",
+        "sad piano",
+        "reunion"
+      ],
+      "variation": "Instrumental cinematic piano at 68 BPM. Leave wide spaces between felt piano chords. On the reprise, a cello answers each phrase. Stop both parts before the final spoken line.",
+      "why": "An answering cello can suggest two people taking turns. Doubling joins the two sounds into one gesture.",
+      "fix": "If the score competes with the dialogue, request a shortened reprise with a damped piano ending, then check the cut against the scene.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental cinematic piano at 68 BPM. Leave wide spaces between felt piano chords. On the reprise, a cello doubles the top notes. Stop both parts before the final spoken line."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_emotional-piano#draft?mode=idea&instrumental=true&prompt=Instrumental+cinematic+piano+at+68+BPM.+Leave+wide+spaces+between+felt+piano+chords.+On+the+reprise%2C+a+cello+doubles+the+top+notes.+Stop+both+parts+before+the+final+spoken+line."
+    },
+    {
+      "id": "suspense",
+      "name": "Suspense Underscore",
+      "bpm_range": "66-88",
+      "moods": [
+        "uneasy",
+        "watchful",
+        "tense"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "muted bass strings",
+        "woodblock",
+        "bowed cymbal"
+      ],
+      "recommended_structure": [
+        "Pulse",
+        "Escalation",
+        "Hold",
+        "Cut"
+      ],
+      "example_prompt": "Instrumental suspense at 72 BPM. Pulse muted low strings under a faint bowed cymbal. A woodblock ticks every four beats. Cut the music dry as the handle turns.",
+      "use": "A thriller scene built around a door handle turning",
+      "voice": "instrumental",
+      "before": "Keep the tension alive through a slow push toward the door. The handle turning should be the first real shock.",
+      "edit": "Double the rate of the woodblock while the low strings stay put.",
+      "aliases": [
+        "thriller",
+        "tension",
+        "mystery",
+        "horror",
+        "sound design"
+      ],
+      "variation": "Instrumental suspense at 72 BPM. Pulse muted low strings under a faint bowed cymbal. A woodblock ticks every two beats. Cut the music dry as the handle turns.",
+      "why": "A faster tick can make the wait feel shorter without moving the scene to a faster tempo.",
+      "fix": "If the tick gives away the scare, soften its attack and omit the last tick before the cut.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental suspense at 72 BPM. Pulse muted low strings under a faint bowed cymbal. A woodblock ticks every four beats. Cut the music dry as the handle turns."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_suspense#draft?mode=idea&instrumental=true&prompt=Instrumental+suspense+at+72+BPM.+Pulse+muted+low+strings+under+a+faint+bowed+cymbal.+A+woodblock+ticks+every+four+beats.+Cut+the+music+dry+as+the+handle+turns."
+    },
+    {
+      "id": "product-intro",
+      "name": "Product Showcase Intro",
+      "bpm_range": "100-126",
+      "moods": [
+        "precise",
+        "bright",
+        "polished"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "marimba",
+        "muted bass",
+        "finger snaps",
+        "bell"
+      ],
+      "recommended_structure": [
+        "Pickup",
+        "Reveal",
+        "Sting"
+      ],
+      "example_prompt": "Instrumental product sting at 120 BPM in 4/4. Use a four-bar cue with marimba, snaps and muted bass. Hit one clear bell on beat one of bar four and cut the groove there.",
+      "use": "A short intro for a product video or logo reveal",
+      "voice": "instrumental",
+      "before": "We have eight seconds to show the package, open it and hold on the logo. Leave a little silence after the mark.",
+      "edit": "Place the logo chime two beats later in the last bar.",
+      "aliases": [
+        "short intro",
+        "product showcase",
+        "logo sting",
+        "bumper",
+        "brand video",
+        "unboxing"
+      ],
+      "variation": "Instrumental product sting at 120 BPM in 4/4. Use a four-bar cue with marimba, snaps and muted bass. Hit one clear bell on beat three of bar four and cut the groove there.",
+      "why": "At 120 BPM two beats take one second. This gives the unboxing an extra second at the expense of the logo hold.",
+      "fix": "If the chime rings past the cut, ask for a short damped bell. Check the actual duration and trim the clip to picture.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental product sting at 120 BPM in 4/4. Use a four-bar cue with marimba, snaps and muted bass. Hit one clear bell on beat one of bar four and cut the groove there."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_product-intro#draft?mode=idea&instrumental=true&prompt=Instrumental+product+sting+at+120+BPM+in+4%2F4.+Use+a+four-bar+cue+with+marimba%2C+snaps+and+muted+bass.+Hit+one+clear+bell+on+beat+one+of+bar+four+and+cut+the+groove+there."
+    },
+    {
+      "id": "travel-vlog",
+      "name": "Travel Vlog Pop",
+      "bpm_range": "100-122",
+      "moods": [
+        "carefree",
+        "curious",
+        "sunny"
+      ],
+      "vocals": "wordless group hook with a single lead in the verses",
+      "instruments": [
+        "ukulele",
+        "palm claps",
+        "bass guitar",
+        "tambourine"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Hook",
+        "Verse 2",
+        "Hook",
+        "Outro"
+      ],
+      "example_prompt": "Travel pop at 112 BPM. Set a light solo verse over ukulele, bass and claps. Leave two bars for street sounds. Sing a wordless group hook with tambourine at the harbor reveal.",
+      "use": "A travel reel alternating street sound and singing",
+      "voice": "vocal",
+      "before": "Keep the market vendors audible between shots. Save a wordless sing-along for the wide view of the harbor.",
+      "edit": "Strip the hook back to voices and claps.",
+      "aliases": [
+        "travel vlog",
+        "travel video",
+        "vacation",
+        "reels",
+        "vlog music"
+      ],
+      "variation": "Travel pop at 112 BPM. Set a light solo verse over ukulele, bass and claps. Leave two bars for street sounds. Sing a wordless group hook over claps alone at the harbor reveal.",
+      "why": "Claps can echo the pulse of foot traffic. The lighter backing gives the change from street noise to singing a different scale.",
+      "fix": "If voices fill the market shots, specify a two-bar instrumental gap and cut to the location recording there.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Travel pop at 112 BPM. Set a light solo verse over ukulele, bass and claps. Leave two bars for street sounds. Sing a wordless group hook with tambourine at the harbor reveal.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_travel-vlog#draft?mode=idea&prompt=Travel+pop+at+112+BPM.+Set+a+light+solo+verse+over+ukulele%2C+bass+and+claps.+Leave+two+bars+for+street+sounds.+Sing+a+wordless+group+hook+with+tambourine+at+the+harbor+reveal."
+    },
+    {
+      "id": "boss-battle",
+      "name": "Boss Battle",
+      "bpm_range": "138-168",
+      "moods": [
+        "fierce",
+        "relentless",
+        "urgent"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "distorted bass",
+        "floor toms",
+        "staccato strings",
+        "low horns"
+      ],
+      "recommended_structure": [
+        "Warning",
+        "Phase A",
+        "Turn",
+        "Phase B",
+        "Loop"
+      ],
+      "example_prompt": "Instrumental boss battle at 156 BPM. Staccato strings jab over distorted bass and floor toms. Signal phase two with a low horn blast. Keep the pulse running into the loop.",
+      "use": "A game fight with an audible change of attack pattern",
+      "voice": "instrumental",
+      "before": "Signal a second attack phase clearly enough for a player watching the edge of the screen.",
+      "edit": "Split the long horn warning into three short calls.",
+      "aliases": [
+        "boss fight",
+        "combat",
+        "action game",
+        "video game",
+        "battle music"
+      ],
+      "variation": "Instrumental boss battle at 156 BPM. Staccato strings jab over distorted bass and floor toms. Signal phase two with three short horn calls. Keep the pulse running into the loop.",
+      "why": "The player can count a set of short attacks. A single blast leaves more space after the cue.",
+      "fix": "If combat sounds bury the warning, drop the bass for the horn entrance and audition the mix with effects enabled.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental boss battle at 156 BPM. Staccato strings jab over distorted bass and floor toms. Signal phase two with a low horn blast. Keep the pulse running into the loop."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_boss-battle#draft?mode=idea&instrumental=true&prompt=Instrumental+boss+battle+at+156+BPM.+Staccato+strings+jab+over+distorted+bass+and+floor+toms.+Signal+phase+two+with+a+low+horn+blast.+Keep+the+pulse+running+into+the+loop."
+    },
+    {
+      "id": "fantasy-rpg",
+      "name": "Fantasy RPG Town",
+      "bpm_range": "72-92",
+      "moods": [
+        "welcoming",
+        "pastoral",
+        "unhurried"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "lute",
+        "wooden flute",
+        "frame drum",
+        "fiddle"
+      ],
+      "recommended_structure": [
+        "Gate",
+        "Market",
+        "Courtyard",
+        "Market",
+        "Loop"
+      ],
+      "example_prompt": "Instrumental fantasy RPG at 82 BPM. Lute and frame drum keep an easy pace. The flute plays a market tune. In the courtyard, a fiddle takes it up. Loop back on a quiet pickup.",
+      "use": "An RPG town loop for talking to merchants",
+      "voice": "instrumental",
+      "before": "The player may spend ten minutes trading. Give the square a sense of place without announcing a grand arrival every time the music loops.",
+      "edit": "Pass the flute tune to the lute for the courtyard visit.",
+      "aliases": [
+        "fantasy",
+        "role playing game",
+        "medieval",
+        "town theme",
+        "village",
+        "exploration"
+      ],
+      "variation": "Instrumental fantasy RPG at 82 BPM. Lute and frame drum keep an easy pace. The flute plays a market tune. In the courtyard, the lute takes it up. Loop back on a quiet pickup.",
+      "why": "The lute's quick decay leaves holes for dialogue. A sustained fiddle ties the two locations together.",
+      "fix": "If the loop keeps announcing its return, remove the final flourish and carry the frame drum across the join.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental fantasy RPG at 82 BPM. Lute and frame drum keep an easy pace. The flute plays a market tune. In the courtyard, a fiddle takes it up. Loop back on a quiet pickup."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_fantasy-rpg#draft?mode=idea&instrumental=true&prompt=Instrumental+fantasy+RPG+at+82+BPM.+Lute+and+frame+drum+keep+an+easy+pace.+The+flute+plays+a+market+tune.+In+the+courtyard%2C+a+fiddle+takes+it+up.+Loop+back+on+a+quiet+pickup."
+    },
+    {
+      "id": "cozy-game",
+      "name": "Cozy Game",
+      "bpm_range": "82-106",
+      "moods": [
+        "cosy",
+        "playful",
+        "mellow"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "kalimba",
+        "upright bass",
+        "soft brush taps",
+        "clarinet"
+      ],
+      "recommended_structure": [
+        "Loop A",
+        "Loop B",
+        "Turnaround",
+        "Loop A"
+      ],
+      "example_prompt": "Instrumental cozy game loop at 96 BPM. Kalimba skips above plucked bass and brush taps. A clarinet answers every second phrase. Keep the same bass pulse through the turnaround.",
+      "use": "A cozy farming game loop for sorting a crowded inventory",
+      "voice": "instrumental",
+      "before": "Give the player a companionable little tune while leaving the sounds of planting and picking up items easy to hear.",
+      "edit": "Let twice as many phrases go by between clarinet replies.",
+      "aliases": [
+        "cozy game",
+        "cosy game",
+        "farming sim",
+        "crafting",
+        "inventory",
+        "game loop"
+      ],
+      "variation": "Instrumental cozy game loop at 96 BPM. Kalimba skips above plucked bass and brush taps. A clarinet answers every fourth phrase. Keep the same bass pulse through the turnaround.",
+      "why": "A less frequent reply can keep the tune fresh across many passes and free up space for item sounds.",
+      "fix": "If the kalimba resembles a reward chime, lower it by an octave and soften the first hit of each phrase.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental cozy game loop at 96 BPM. Kalimba skips above plucked bass and brush taps. A clarinet answers every second phrase. Keep the same bass pulse through the turnaround."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_cozy-game#draft?mode=idea&instrumental=true&prompt=Instrumental+cozy+game+loop+at+96+BPM.+Kalimba+skips+above+plucked+bass+and+brush+taps.+A+clarinet+answers+every+second+phrase.+Keep+the+same+bass+pulse+through+the+turnaround."
+    },
+    {
+      "id": "meditation",
+      "name": "Meditation Drone",
+      "bpm_range": "48-66",
+      "moods": [
+        "still",
+        "airy",
+        "grounded"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "harmonium",
+        "bamboo flute",
+        "singing bowl"
+      ],
+      "recommended_structure": [
+        "Arrival",
+        "Drone",
+        "Air",
+        "Return",
+        "Release"
+      ],
+      "example_prompt": "Instrumental meditation at 60 BPM. Hold a quiet harmonium drone with no drums. Let a bamboo flute breathe over it. Sound a soft bowl every eight bars as a marker for the guide.",
+      "use": "A guided meditation with long stretches of spoken instruction",
+      "voice": "instrumental",
+      "before": "Give the guide a gentle way to signal a new section without a drum beat or a loud change in volume.",
+      "edit": "Space the bowl markers twice as far apart.",
+      "aliases": [
+        "guided meditation",
+        "drone",
+        "mindfulness",
+        "relaxation",
+        "yoga"
+      ],
+      "variation": "Instrumental meditation at 60 BPM. Hold a quiet harmonium drone with no drums. Let a bamboo flute breathe over it. Sound a soft bowl every sixteen bars as a marker for the guide.",
+      "why": "Longer spans let the guide finish a thought before the next cue. The drone supplies continuity between markers.",
+      "fix": "If a bright strike interrupts a sentence, ask for a softly rubbed bowl with a slow onset, then line up the cues in the edit.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental meditation at 60 BPM. Hold a quiet harmonium drone with no drums. Let a bamboo flute breathe over it. Sound a soft bowl every eight bars as a marker for the guide."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_meditation#draft?mode=idea&instrumental=true&prompt=Instrumental+meditation+at+60+BPM.+Hold+a+quiet+harmonium+drone+with+no+drums.+Let+a+bamboo+flute+breathe+over+it.+Sound+a+soft+bowl+every+eight+bars+as+a+marker+for+the+guide."
+    },
+    {
+      "id": "deep-focus",
+      "name": "Deep Focus",
+      "bpm_range": "84-108",
+      "moods": [
+        "focused",
+        "measured",
+        "steady"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "muted electric piano",
+        "soft pulse synth",
+        "brushed snare"
+      ],
+      "recommended_structure": [
+        "Pattern A",
+        "Pattern B",
+        "Pattern A",
+        "Loop"
+      ],
+      "example_prompt": "Instrumental deep focus at 96 BPM. Repeat a muted electric piano figure over a soft synth pulse and brushed snare. Change one inner note every eight bars. Keep the volume level.",
+      "use": "A writing session with a steady sense of motion",
+      "voice": "instrumental",
+      "before": "I keep waiting for the next chorus when I write. Give me a quiet pattern with just enough movement to keep time.",
+      "edit": "Move the slow change from the middle of the chord to the bass.",
+      "aliases": [
+        "concentration",
+        "productivity",
+        "coding",
+        "study music",
+        "work music",
+        "deep work"
+      ],
+      "variation": "Instrumental deep focus at 96 BPM. Repeat a muted electric piano figure over a soft synth pulse and brushed snare. Change one bass note every eight bars. Keep the volume level.",
+      "why": "The same small pitch change can feel larger at the bottom of a chord. Compare how often it draws your attention away from a paragraph.",
+      "fix": "If the piano develops a prominent tune, limit the upper notes to two pitches and keep their rhythm fixed.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental deep focus at 96 BPM. Repeat a muted electric piano figure over a soft synth pulse and brushed snare. Change one inner note every eight bars. Keep the volume level."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_deep-focus#draft?mode=idea&instrumental=true&prompt=Instrumental+deep+focus+at+96+BPM.+Repeat+a+muted+electric+piano+figure+over+a+soft+synth+pulse+and+brushed+snare.+Change+one+inner+note+every+eight+bars.+Keep+the+volume+level."
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep Ambient",
+      "bpm_range": "44-64",
+      "moods": [
+        "soft",
+        "drowsy",
+        "tranquil"
+      ],
+      "vocals": "None (instrumental only)",
+      "instruments": [
+        "muted felt piano",
+        "low synth pad",
+        "bowed vibraphone"
+      ],
+      "recommended_structure": [
+        "Settling",
+        "Drift",
+        "Dissolve"
+      ],
+      "example_prompt": "Instrumental sleep ambient at 54 BPM. Float muted piano and bowed vibraphone over a low pad. No percussion. Fade the piano before the vibraphone. Leave the pad to die away.",
+      "use": "A quiet end to an evening playlist",
+      "voice": "instrumental",
+      "before": "I want the last track to taper away without a bright final chord that calls attention back to the speakers.",
+      "edit": "Reverse the order in which the two acoustic sounds disappear.",
+      "aliases": [
+        "bedtime",
+        "wind down",
+        "nighttime",
+        "relaxing ambient",
+        "calm music"
+      ],
+      "variation": "Instrumental sleep ambient at 54 BPM. Float muted piano and bowed vibraphone over a low pad. No percussion. Fade the piano after the vibraphone. Leave the pad to die away.",
+      "why": "The piano has a distinct attack. The bowed bars can blend into the pad for a less defined ending.",
+      "fix": "If the last note jumps out, request a gradual release on a held chord with no fresh attacks in the final bars.",
+      "editor": {
+        "mode": "idea",
+        "instrumental": true,
+        "prompt": "Instrumental sleep ambient at 54 BPM. Float muted piano and bowed vibraphone over a low pad. No percussion. Fade the piano before the vibraphone. Leave the pad to die away."
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_sleep#draft?mode=idea&instrumental=true&prompt=Instrumental+sleep+ambient+at+54+BPM.+Float+muted+piano+and+bowed+vibraphone+over+a+low+pad.+No+percussion.+Fade+the+piano+before+the+vibraphone.+Leave+the+pad+to+die+away."
+    },
+    {
+      "id": "gospel",
+      "name": "Contemporary Gospel",
+      "bpm_range": "80-108",
+      "moods": [
+        "joyful",
+        "resolute",
+        "uplifting"
+      ],
+      "vocals": "solo lead with a responsive choir and a repeated closing refrain",
+      "instruments": [
+        "tonewheel organ",
+        "handclaps",
+        "bass guitar",
+        "piano"
+      ],
+      "recommended_structure": [
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Chorus",
+        "Bridge",
+        "Final Chorus",
+        "Vamp"
+      ],
+      "example_prompt": "Gospel at 96 BPM. Piano and organ support a solo lead with claps on two and four. Have the choir enter after the lead finishes. Repeat the refrain over a bass vamp.",
+      "use": "A community celebration with a refrain the room can learn",
+      "voice": "vocal",
+      "before": "The soloist introduces a line. Leave an obvious opening for people hearing it for the first time to answer.",
+      "edit": "Bring the choir in while the soloist is still holding the last word.",
+      "aliases": [
+        "gospel choir",
+        "call and response",
+        "praise",
+        "church",
+        "community singing"
+      ],
+      "variation": "Gospel at 96 BPM. Piano and organ support a solo lead with claps on two and four. Have the choir enter under the last held word. Repeat the refrain over a bass vamp.",
+      "why": "Overlapping the voices can carry energy across the handoff. A clean pause makes the turn easier for a new group to hear.",
+      "fix": "If the response becomes a wall of sound, give the choir a short unison answer and let the organ rest during it.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Gospel at 96 BPM. Piano and organ support a solo lead with claps on two and four. Have the choir enter after the lead finishes. Repeat the refrain over a bass vamp.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_gospel#draft?mode=idea&prompt=Gospel+at+96+BPM.+Piano+and+organ+support+a+solo+lead+with+claps+on+two+and+four.+Have+the+choir+enter+after+the+lead+finishes.+Repeat+the+refrain+over+a+bass+vamp."
+    },
+    {
+      "id": "a-cappella",
+      "name": "A Cappella",
+      "bpm_range": "88-116",
+      "moods": [
+        "nimble",
+        "mischievous",
+        "bright"
+      ],
+      "vocals": "five unaccompanied voices with vocal bass and mouth percussion",
+      "instruments": [
+        "vocal bass",
+        "mouth percussion",
+        "harmony voices"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Hook",
+        "Verse 2",
+        "Hook",
+        "Break",
+        "Final Chorus"
+      ],
+      "example_prompt": "A cappella at 104 BPM. Five voices only. Vocal bass and mouth percussion back a crisp solo hook with two close harmonies. Leave mouth percussion alone for a bar before the final chorus.",
+      "use": "A vocal group number with a surprise break",
+      "voice": "vocal",
+      "before": "Five singers have no instruments on stage. Give the audience a moment to hear exactly who has been keeping the beat.",
+      "edit": "Spotlight the bass singer for the one-bar break.",
+      "aliases": [
+        "acapella",
+        "acappella",
+        "vocal only",
+        "unaccompanied",
+        "beatbox"
+      ],
+      "variation": "A cappella at 104 BPM. Five voices only. Vocal bass and mouth percussion back a crisp solo hook with two close harmonies. Leave vocal bass alone for a bar before the final chorus.",
+      "why": "The percussion solo exposes the rhythm. A bass solo gives the group a pitch to come back to as well.",
+      "fix": "If a drum kit appears, describe the pulse as lip pops and tongue clicks and keep the vocal setting enabled.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "A cappella at 104 BPM. Five voices only. Vocal bass and mouth percussion back a crisp solo hook with two close harmonies. Leave mouth percussion alone for a bar before the final chorus.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_a-cappella#draft?mode=idea&prompt=A+cappella+at+104+BPM.+Five+voices+only.+Vocal+bass+and+mouth+percussion+back+a+crisp+solo+hook+with+two+close+harmonies.+Leave+mouth+percussion+alone+for+a+bar+before+the+final+chorus."
+    },
+    {
+      "id": "choir",
+      "name": "Chamber Choir",
+      "bpm_range": "58-80",
+      "moods": [
+        "solemn",
+        "luminous",
+        "tender"
+      ],
+      "vocals": "four-part mixed choir with a unison opening",
+      "instruments": [
+        "soprano",
+        "alto",
+        "tenor",
+        "bass voices",
+        "soft organ"
+      ],
+      "recommended_structure": [
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Final Chorus",
+        "Coda"
+      ],
+      "example_prompt": "Chamber choir at 72 BPM. Open in unison over soft organ. Let four voices spread into harmony on the first chorus. Release the last chord together and leave a long silence.",
+      "use": "A choral closing piece for a candlelit hall",
+      "voice": "vocal",
+      "before": "Give the room one clear melody before the parts fan out, with enough time for the hall to fall quiet at the end.",
+      "edit": "Save the four-part harmony for the last appearance of the chorus.",
+      "aliases": [
+        "choral",
+        "satb",
+        "four part harmony",
+        "concert choir",
+        "ceremonial"
+      ],
+      "variation": "Chamber choir at 72 BPM. Open in unison over soft organ. Let four voices spread into harmony only on the final chorus. Release the last chord together and leave a long silence.",
+      "why": "Waiting makes the first full chord a single event that can coincide with the lights going down.",
+      "fix": "If words blur in the hall, align the consonants across all four parts and shorten the organ release.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Chamber choir at 72 BPM. Open in unison over soft organ. Let four voices spread into harmony on the first chorus. Release the last chord together and leave a long silence.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_choir#draft?mode=idea&prompt=Chamber+choir+at+72+BPM.+Open+in+unison+over+soft+organ.+Let+four+voices+spread+into+harmony+on+the+first+chorus.+Release+the+last+chord+together+and+leave+a+long+silence."
+    },
+    {
+      "id": "bossa-nova",
+      "name": "Bossa Nova",
+      "bpm_range": "104-132",
+      "moods": [
+        "breezy",
+        "mellow",
+        "intimate"
+      ],
+      "vocals": "conversational solo singer with light syncopation",
+      "instruments": [
+        "nylon string guitar",
+        "upright bass",
+        "brushes",
+        "flute"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Chorus",
+        "Verse 2",
+        "Instrumental Break",
+        "Final Chorus"
+      ],
+      "example_prompt": "Bossa nova at 120 BPM. Syncopated nylon guitar chords, quiet brushes and upright bass under an easy solo vocal. Let the flute answer after each verse. Give it a short solo.",
+      "use": "A café set with a conversation between singer and flute",
+      "voice": "vocal",
+      "before": "I want the singer to sound as if they are telling a private story across a table. Let the flute react to the story.",
+      "edit": "Move the flute replies into the chorus, keeping the solo break intact.",
+      "aliases": [
+        "bossa",
+        "brazilian jazz",
+        "cafe",
+        "lounge",
+        "acoustic jazz"
+      ],
+      "variation": "Bossa nova at 120 BPM. Syncopated nylon guitar chords, quiet brushes and upright bass under an easy solo vocal. Let the flute answer between chorus lines. Give it a short solo.",
+      "why": "Replies between lines turn the refrain into a dialogue. An answer after a verse gives the storyteller a longer stretch alone.",
+      "fix": "If the guitar and flute both fill the same gap, let the guitar hold a chord under the flute reply.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Bossa nova at 120 BPM. Syncopated nylon guitar chords, quiet brushes and upright bass under an easy solo vocal. Let the flute answer after each verse. Give it a short solo.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_bossa-nova#draft?mode=idea&prompt=Bossa+nova+at+120+BPM.+Syncopated+nylon+guitar+chords%2C+quiet+brushes+and+upright+bass+under+an+easy+solo+vocal.+Let+the+flute+answer+after+each+verse.+Give+it+a+short+solo."
+    },
+    {
+      "id": "afrobeats",
+      "name": "Afrobeats",
+      "bpm_range": "94-116",
+      "moods": [
+        "sunny",
+        "playful",
+        "easygoing"
+      ],
+      "vocals": "relaxed melodic lead with a small group answering the hook",
+      "instruments": [
+        "syncopated kick",
+        "shakers",
+        "muted guitar",
+        "rounded bass"
+      ],
+      "recommended_structure": [
+        "Intro",
+        "Verse 1",
+        "Hook",
+        "Verse 2",
+        "Hook",
+        "Bridge",
+        "Final Chorus"
+      ],
+      "example_prompt": "Afrobeats at 106 BPM. Weave muted guitar around shakers, rounded bass and a syncopated kick. Let a relaxed lead sing the invitation. Add group answers from the first hook.",
+      "use": "An outdoor party track with a hook for friends to answer",
+      "voice": "vocal",
+      "before": "The first verse is a private invitation. By the last chorus the whole party should be singing back.",
+      "edit": "Keep the lead on its own through both early hooks.",
+      "aliases": [
+        "afropop",
+        "afro pop",
+        "afrobeats party",
+        "summer party",
+        "dance"
+      ],
+      "variation": "Afrobeats at 106 BPM. Weave muted guitar around shakers, rounded bass and a syncopated kick. Let a relaxed lead sing the invitation. Add group answers only in the last chorus.",
+      "why": "An early response teaches the phrase. Holding it back gives the final chorus a fresh crowd sound.",
+      "fix": "If the guitar hides the replies, shorten its strokes and leave the last beat of each answer free.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Afrobeats at 106 BPM. Weave muted guitar around shakers, rounded bass and a syncopated kick. Let a relaxed lead sing the invitation. Add group answers from the first hook.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_afrobeats#draft?mode=idea&prompt=Afrobeats+at+106+BPM.+Weave+muted+guitar+around+shakers%2C+rounded+bass+and+a+syncopated+kick.+Let+a+relaxed+lead+sing+the+invitation.+Add+group+answers+from+the+first+hook."
+    },
+    {
+      "id": "latin-pop",
+      "name": "Latin Pop",
+      "bpm_range": "90-108",
+      "moods": [
+        "bold",
+        "warm",
+        "celebratory"
+      ],
+      "vocals": "rhythmic solo verse and a doubled sing-along chorus",
+      "instruments": [
+        "nylon guitar",
+        "hand percussion",
+        "electric bass",
+        "brass"
+      ],
+      "recommended_structure": [
+        "Verse 1",
+        "Pre-Chorus",
+        "Chorus",
+        "Verse 2",
+        "Pre-Chorus",
+        "Chorus",
+        "Bridge",
+        "Final Chorus"
+      ],
+      "example_prompt": "Latin pop at 100 BPM. Set a nimble solo verse over nylon guitar, hand drums and electric bass. Double the chorus vocal. Place a brass accent before the turn and leave the next beat open.",
+      "use": "A dance video with a clear cue for a partner turn",
+      "voice": "vocal",
+      "before": "Two dancers need a short, recognizable cue for a turn. Keep the singer in front for the rest of the chorus.",
+      "edit": "Land the brass on the movement instead of just ahead of it.",
+      "aliases": [
+        "latin dance",
+        "pop latino",
+        "partner dance",
+        "choreography",
+        "dance video"
+      ],
+      "variation": "Latin pop at 100 BPM. Set a nimble solo verse over nylon guitar, hand drums and electric bass. Double the chorus vocal. Place a brass accent on the turn and leave the next beat open.",
+      "why": "An early hit can cue the dancers. A simultaneous hit can underline the motion for a viewer who already sees the turn.",
+      "fix": "If the cue lands in different places, request one brass stab on the first beat of each chorus and match the choreography to that beat.",
+      "editor": {
+        "mode": "idea",
+        "prompt": "Latin pop at 100 BPM. Set a nimble solo verse over nylon guitar, hand drums and electric bass. Double the chorus vocal. Place a brass accent before the turn and leave the next beat open.",
+        "instrumental": false
+      },
+      "url": "https://songbounce.com/ai-music-generator?utm_source=github&utm_medium=referral&utm_campaign=open_tools&utm_content=prompt_latin-pop#draft?mode=idea&prompt=Latin+pop+at+100+BPM.+Set+a+nimble+solo+verse+over+nylon+guitar%2C+hand+drums+and+electric+bass.+Double+the+chorus+vocal.+Place+a+brass+accent+before+the+turn+and+leave+the+next+beat+open."
+    }
+  ]
+}
