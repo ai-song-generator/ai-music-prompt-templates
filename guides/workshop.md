@@ -1,6 +1,6 @@
 # Three decisions to make before keeping a take
 
-Run these commands from the repository root to print the editor fields offline. Each pair uses the [catalog](../examples/try.md) labels. Draft links open A. For B, replace only the Idea text.
+Run these commands from the repository root to print the editor fields offline. Each pair uses the [catalog](../examples/try.md) labels. Open A or B directly from the catalog, or change `--format editor` to `--format url` below to print a link.
 
 The exercises below are untested. If you generate audio, check the cost first. Keep the model, duration and available settings fixed within each pair. Match playback levels and hide the labels until you have written down what you heard.
 
@@ -36,7 +36,7 @@ Use the outline to locate the first chorus and the verse that follows it. Mark t
 - If the delayed entrance helps you find the new verse, keep that cue. If the first verse needs more movement, try the early entrance.
 - If you cannot separate the shaker from the guitar, mark the timing as unclear. Try a dry shaker on the offbeats in both ideas for a fresh comparison.
 
-**Check the labels.** The separate [shaker-entry listening plan](listening.md) runs this pair in reverse. Its A starts on verse one and its B on verse two. Record the verse number when comparing notes.
+**Comparing older notes?** The [shaker-entry listening plan](listening.md) used the reverse order before v1.3.0. Match takes by verse number when comparing results across versions.
 
 ## Can the puzzle loop restart without breaking the pulse?
 

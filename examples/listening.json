@@ -41,11 +41,11 @@
       "question": "Is the start of verse two easier to locate when the shaker waits until then?",
       "a": {
         "instrumental": false,
-        "prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse one, and an honest close vocal with soft harmony on the final chorus."
+        "prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse two, and an honest close vocal with soft harmony on the final chorus."
       },
       "b": {
         "instrumental": false,
-        "prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse two, and an honest close vocal with soft harmony on the final chorus."
+        "prompt": "Warm acoustic folk at 92 BPM. Fingerpicked steel-string guitar, quiet upright bass, gentle shaker entering on verse one, and an honest close vocal with soft harmony on the final chorus."
       },
       "listen_for": "Mark the first audible shaker and second verse entrance separately. Record their offset in beats, or mark the part absent if you cannot identify it."
     },

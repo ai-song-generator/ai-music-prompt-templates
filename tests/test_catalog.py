@@ -34,7 +34,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_release_compatibility(self):
         rows = {row["id"]: row for row in self.rows}
-        for tag, count in (("v1.0.0", 8), ("v1.1.0", 16)):
+        for tag, count in (("v1.0.0", 8), ("v1.1.0", 16), ("v1.2.0", 40)):
             digests = catalog.load(f"tests/{tag}.sha256.json")
             self.assertEqual(len(digests), count)
             for key, digest in digests.items():
@@ -182,7 +182,7 @@ class CatalogTests(unittest.TestCase):
     def test_published_links_round_trip(self):
         page = (catalog.ROOT / "examples/try.md").read_text(encoding="utf-8")
         self.assertEqual(page, catalog.examples(self.rows, self.edits))
-        links = re.findall(r"\[Open [^\]]+ example\]\(([^)]+)\)", page)
+        links = re.findall(r"\[A\]\(([^)]+)\)", page)
         self.assertEqual(len(links), len(self.rows))
         self.assertEqual(len(set(links)), len(links))
         for row, link in zip(self.rows, links):
@@ -220,6 +220,40 @@ class CatalogTests(unittest.TestCase):
                         self.assertIn(note[field], entry)
                 for value in (expected["prompt"], note.get("variation", expected["prompt"])):
                     self.assertIn(f"```text\n{value}\n```", entry)
+
+    def test_draft_variants(self):
+        page = (catalog.ROOT / "examples/try.md").read_text(encoding="utf-8")
+        rows = [row for row in self.rows if "variation" in self.edits[row["id"]]]
+        links = re.findall(r"\[B\]\(([^)]+)\)", page)
+        self.assertEqual(len(rows), len(links))
+        self.assertEqual(len(links), len(set(links)))
+        for row, link in zip(rows, links):
+            key = row["id"]
+            note = self.edits[key]
+            with self.subTest(key=key):
+                a = urlsplit(catalog.draft_url(row, note))
+                b = urlsplit(link)
+                self.assertEqual(link, catalog.draft_url(row, note, variation="b"))
+                self.assertEqual(b[:3], a[:3])
+                self.assertEqual(b.query, a.query + "_b")
+                self.assertTrue(b.fragment.startswith("draft?"))
+                before = parse_qs(a.fragment[6:], keep_blank_values=True)
+                after = parse_qs(b.fragment[6:], keep_blank_values=True)
+                self.assertNotEqual(before["prompt"], after["prompt"])
+                self.assertEqual(after, {**before, "prompt": [note["variation"]]})
+        note = {**self.edits["pop"]}
+        del note["variation"]
+        for variant in ("b", "", "missing"):
+            with self.assertRaises(ValueError):
+                catalog.draft_url(rows[0], note, variation=variant)
+
+    def test_arrangement_plan_agrees_with_catalog(self):
+        plan = next(p for p in self.plans["experiments"] if p["id"] == "shaker-entry")
+        self.assertIn("verse two", plan["a"]["prompt"])
+        self.assertIn("verse one", plan["b"]["prompt"])
+        reversed_pair = {**plan, "a": plan["b"], "b": plan["a"]}
+        with self.assertRaises(ValueError):
+            catalog.validate_plans(self.data, self.edits, {**self.plans, "experiments": [reversed_pair]})
 
     def test_readme_matches_catalog(self):
         text = (catalog.ROOT / "README.md").read_text(encoding="utf-8")
@@ -417,7 +451,22 @@ class SearchTests(unittest.TestCase):
             self.search("--id", "pop", "--format", "copy", "--variation", "b"), fields["variation"] + "\n"
         )
         self.assertIn("Instrumental: on", self.search("--id", "lofi-instrumental", "--format", "editor"))
-        self.assertEqual(self.search("--variation", "b", "--format", "url", status=2), "")
+        self.assertEqual(self.search("--variation", "b", "--format", "json", status=2), "")
+        self.assertEqual(self.search("--variation", "a", "--format", "outline", status=2), "")
+
+    def test_url_export_matches_both_catalog_links(self):
+        for pick in ("a", "b"):
+            rows = catalog.load("templates/genres.json")["genres"]
+            notes = catalog.load("examples/edits.json")
+            selected = [r for r in rows if pick == "a" or "variation" in notes[r["id"]]]
+            args = ["--variation", pick, "--format", "url"]
+            if len(selected) != len(rows):
+                self.assertEqual(self.search(*args, status=1), "")
+                continue
+            actual = self.search(*args).splitlines()
+            self.assertEqual(actual, [catalog.draft_url(r, notes[r["id"]], variation=pick) for r in rows])
+            if pick == "a":
+                self.assertEqual(actual, self.search("--format", "url").splitlines())
 
     def test_outlines_keep_repeated_sections_and_refuse_ambiguous_results(self):
         expected = next(

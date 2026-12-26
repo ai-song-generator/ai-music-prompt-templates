@@ -9,7 +9,7 @@
 
 **40 original music briefs, each with two ways to arrange it.** Find a sound, compare one creative choice and copy the idea into your own workflow. Includes 22 vocal and 18 instrumental arrangements, editable drafts and troubleshooting notes.
 
-**[Browse all 40](examples/try.md)** · [Download JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.2.0/catalog.json) · [CSV](dist/prompts.csv) · [JSONL](dist/prompts.jsonl) · [Data guide](guides/data.md)
+**[Browse all 40](examples/try.md)** · [Download JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.3.0/catalog.json) · [CSV](dist/prompts.csv) · [JSONL](dist/prompts.jsonl) · [Data guide](guides/data.md)
 
 ![Offline search, editor fields and a lyric outline from the command line](assets/demo.gif)
 
@@ -39,16 +39,20 @@ Try delaying the harmonies until the second chorus. The link fills in the idea, 
 
 ## Find a prompt offline
 
-[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.2.0.zip). In the extracted directory, use Python 3.9+ with no extra packages.
+[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.3.0.zip). In the extracted directory, use Python 3.9+ with no extra packages.
 
 ```sh
 python3 catalog.py find --query "cinematic piano"
-python3 catalog.py find --query duet --voice vocal
+python3 catalog.py find --query "钢琴纯音乐"
+python3 catalog.py find --query "ボーカルなし"
+python3 catalog.py find --query "dúo de folk" --voice vocal
 python3 catalog.py find --similar-to acoustic-folk
 python3 catalog.py find --bpm 84 --voice instrumental
 ```
 
-Search English terms with `--query`. Narrow by `--use`, `--instrument`, `--mood`, `--voice` or exact `--id`. The BPM filter searches an inclusive suggested range. The original tempo stays intact.
+Use `--query` for keywords in English, Chinese, Japanese or Spanish. Try `pódcast` or `podcast`. A search for `instrumental`, `纯音乐`, `ボーカルなし` or `sin voz` returns the 18 instrumental briefs. The search uses curated terms and aliases. The prompts are in English.
+
+Use English tags for `--use`, `--instrument` and `--mood`. Narrow by `--voice` or exact `--id`. The BPM filter searches an inclusive suggested range. The original tempo stays intact.
 
 ## Copy the right fields
 
@@ -57,10 +61,13 @@ python3 catalog.py find --id pop --format editor
 python3 catalog.py find --id acoustic-folk --variation b --format editor
 python3 catalog.py find --id jazz-podcast --format copy
 python3 catalog.py find --id lofi-instrumental --format url
+python3 catalog.py find --id acoustic-folk --variation b --format url
 python3 catalog.py find --query rap --format json
 ```
 
-Use `editor` for separate Idea, Styles, Title and Instrumental settings. The general `copy` format keeps the full text, which can exceed an editor's idea limit. In the Pop draft, Styles holds the genre so the idea fits in 200 characters. Draft links open version A. For B, use the copyable alternative in [the catalog](examples/try.md) or the command above.
+Use `editor` for separate Idea, Styles, Title and Instrumental settings. The general `copy` format keeps the full text, which can exceed an editor's idea limit. In the Pop draft, Styles holds the genre so the idea fits in 200 characters.
+
+[Open either draft](examples/try.md) or use `--format url` to print a link offline. The default is A. Add `--variation b` to try the edit with the same settings. In acoustic folk, A brings in the shaker in verse two and B brings it in a verse earlier.
 
 ## Turn a brief into a lyric draft
 

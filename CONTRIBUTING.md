@@ -27,7 +27,7 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-On Windows use `.venv\Scripts\python.exe`. Review the generated changes to [README](README.md), [examples](examples/try.md) and [data exports](guides/data.md). Open the affected public draft and check its idea, Styles and Instrumental switch. No audio generation is required.
+On Windows use `.venv\Scripts\python.exe`. Review the generated changes to [README](README.md), [examples](examples/try.md) and [data exports](guides/data.md). Check both A and B links for the correct idea, Styles, Title and Instrumental switch. Keep all 40 existing A links compatible with the v1.2.0 fixtures. Test new aliases with `--query` and make sure a vocal brief never appears in an instrumental search. No audio generation is required.
 
 The [v1.0.0](tests/v1.0.0.sha256.json) and [v1.1.0](tests/v1.1.0.sha256.json) fixtures lock the first 16 rows and their published URLs. Leave these fixtures intact when adding prompts. Discuss changes to released data or the schema in an issue first.
 
@@ -47,4 +47,4 @@ For a release, update `VERSION`, the changelog and pinned examples. Regenerate t
 
 ## Cross-platform checks
 
-The required workflow checks Linux and Windows, then runs coverage and a release rehearsal. [macOS compatibility](.github/workflows/macos.yml) runs separately for each branch push and for pull requests from forks. On a same-repository PR, read the push result for that commit. If GitHub cannot allocate a Mac, run the suite from a clean checkout on macOS before releasing. Record the tested commit, Python version and architecture.
+The required workflow checks Linux and Windows, then runs coverage and a release rehearsal. [macOS compatibility](.github/workflows/macos.yml) runs separately for each branch push and for pull requests from forks. On a same-repository PR, read the push result for that commit. If a job is stuck waiting for a runner, a maintainer can select **Actions → macOS compatibility → Run workflow** and choose another image for the same branch. Verify the commit SHA. If GitHub cannot allocate a Mac, run the suite from a clean checkout on macOS before releasing. Investigate any actual test failure before publishing. Record the tested commit, Python version and architecture.
