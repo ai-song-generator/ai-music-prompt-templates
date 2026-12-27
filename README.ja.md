@@ -6,6 +6,8 @@ Songbounce がまとめた **40種類のオリジナル作例**です。歌も�
 
 [全作例を見る](examples/try.md) · [ポッドキャストのオープニング](examples/try.md#template-jazz-podcast) · [フォークのデュエット](examples/try.md#template-folk-duet) · [ゲーム用のループ曲](examples/try.md#template-cozy-game)
 
+[6組の聴き比べプラン（英語）](guides/six-comparisons.md) · 12件の入力とランダムな番号を付けた空の記録表をオフラインで用意します。音声は生成しません。
+
 ## シェイカーの入りを変えてみる
 
 [92 BPM のアコースティックフォーク](examples/try.md#template-acoustic-folk)では、指弾きのギター、ウッドベース、最後のサビのハモりをそのままに、シェイカーが入るタイミングだけを変えます。

@@ -64,3 +64,5 @@ Write down a missing cue explicitly. If neither take follows the requested chang
 | --- | --- | --- | --- | --- |
 | | | | | |
 | | | | | |
+
+[Prepare a listening sheet](six-comparisons.md) for these exercises and three more catalog pairs.

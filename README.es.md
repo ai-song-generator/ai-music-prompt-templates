@@ -6,6 +6,8 @@ Songbounce reúne **40 propuestas originales en inglés**, 22 con voz y 18 instr
 
 [Ver las 40 fichas](examples/try.md) · [Entrada de un pódcast](examples/try.md#template-jazz-podcast) · [Dúo de folk](examples/try.md#template-folk-duet) · [Bucle para un videojuego](examples/try.md#template-cozy-game)
 
+[Seis comparaciones de escucha (en inglés)](guides/six-comparisons.md) · Prepara sin conexión 12 entradas y una hoja en blanco con códigos aleatorios. No se genera audio.
+
 ## ¿En qué estrofa entra el shaker?
 
 Prueba el [folk acústico a 92 BPM](examples/try.md#template-acoustic-folk). Las dos versiones conservan el punteo de guitarra, el contrabajo y las armonías vocales del último estribillo. Solo cambia cuándo entra el shaker.

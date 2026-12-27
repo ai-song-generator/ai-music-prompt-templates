@@ -11,7 +11,7 @@ from io import StringIO
 from pathlib import Path
 from urllib.parse import urlencode
 
-VERSION = "1.3.0"
+VERSION = "1.3.1"
 ROOT = Path(__file__).resolve().parent
 EDITOR = "https://songbounce.com/ai-music-generator"
 LIMITS = {"style": 100, "title": 30, "prompt": 200}
