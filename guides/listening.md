@@ -1,5 +1,7 @@
 # Plan a listening comparison
 
+For the published catalog variations, [prepare six A/B pairs and a blank listening sheet](six-comparisons.md). The four tests below use their own inputs. Only the shaker pair is shared.
+
 **All four comparisons are untested.** The [plan file](../examples/listening.json) contains the exact A and B inputs for idea mode. It includes no audio, ratings or results. The [schema](../examples/listening.schema.json) accepts planned comparisons only.
 
 | ID | Change | What to mark |

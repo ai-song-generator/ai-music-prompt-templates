@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.3.1](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.3.1)
+
+- Find instrumental briefs with `vocal-free`, `vocal free` and additional Chinese search terms.
+- [Read a CSV row with Python](guides/data.md#read-the-csv-in-python) and keep repeated sections in order and the Instrumental switch as a Boolean.
+- [Prepare six listening comparisons](guides/six-comparisons.md) offline. Save the exact A/B ideas and a shuffled, blank CSV. All six are plans with no recordings or results.
+- Take the folk outline through [a complete lyric review](https://github.com/ai-song-generator/lyric-structure-tools/blob/main/docs/prompt-to-lyrics.md). All 40 template IDs, existing draft links and four earlier listening plans are preserved.
+
+Thanks to @jayantkjais for [#8](https://github.com/ai-song-generator/ai-music-prompt-templates/pull/8) and @leofratu for [#10](https://github.com/ai-song-generator/ai-music-prompt-templates/pull/10).
+
 ## [v1.3.0](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/tag/v1.3.0)
 
 - Search 40 English briefs with 700 additional Chinese, Japanese and Spanish aliases. Instrumental queries filter by the vocal setting, even when a vocal brief mentions instruments.

@@ -6,6 +6,8 @@ Songbounce 整理了 **40 组原创英文提示词**，其中 22 组带人声，
 
 [浏览全部模板](examples/try.md) · [播客片头](examples/try.md#template-jazz-podcast) · [民谣对唱](examples/try.md#template-folk-duet) · [游戏循环配乐](examples/try.md#template-cozy-game)
 
+[六组 A/B 听测方案（英文）](guides/six-comparisons.md) · 离线准备 12 条输入和一张随机编号的空白记录表，不生成音频。
+
 ## 让沙锤提前一段进场
 
 打开 [92 BPM 原声民谣](examples/try.md#template-acoustic-folk)。两个版本都保留了指弹吉他、低音提琴和最后一遍副歌的和声。只改沙锤的进场时机。

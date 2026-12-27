@@ -9,7 +9,7 @@
 
 **40 original music briefs, each with two ways to arrange it.** Find a sound, compare one creative choice and copy the idea into your own workflow. Includes 22 vocal and 18 instrumental arrangements, editable drafts and troubleshooting notes.
 
-**[Browse all 40](examples/try.md)** · [Download JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.3.0/catalog.json) · [CSV](dist/prompts.csv) · [JSONL](dist/prompts.jsonl) · [Data guide](guides/data.md)
+**[Browse all 40](examples/try.md)** · [Download JSON](https://github.com/ai-song-generator/ai-music-prompt-templates/releases/download/v1.3.1/catalog.json) · [CSV](dist/prompts.csv) · [JSONL](dist/prompts.jsonl) · [Data guide](guides/data.md)
 
 ![Offline search, editor fields and a lyric outline from the command line](assets/demo.gif)
 
@@ -39,7 +39,7 @@ Try delaying the harmonies until the second chorus. The link fills in the idea, 
 
 ## Find a prompt offline
 
-[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.3.0.zip). In the extracted directory, use Python 3.9+ with no extra packages.
+[Download and unpack the catalog](https://github.com/ai-song-generator/ai-music-prompt-templates/archive/refs/tags/v1.3.1.zip). In the extracted directory, use Python 3.9+ with no extra packages.
 
 ```sh
 python3 catalog.py find --query "cinematic piano"
@@ -76,6 +76,16 @@ python3 catalog.py find --id acoustic-folk --format outline > folk.txt
 ```
 
 Choose one vocal template. Write your own lines below each label, mark any silent introduction as `[Instrumental Intro]` and leave blank lines between sections. Check the completed file locally with [Lyric Structure Tools](https://github.com/ai-song-generator/lyric-structure-tools). An empty outline is a writing aid. It will trigger warnings until filled.
+
+[Work through Last Bus In](https://github.com/ai-song-generator/lyric-structure-tools/blob/main/docs/prompt-to-lyrics.md) to see the folk outline filled in. Fix two empty sections, then find the line where a postcard gets a reply.
+
+## Compare six arrangements offline
+
+```sh
+python3 examples/prepare_listening.py ../listening-session
+```
+
+Prepare 12 written inputs and a blank CSV with shuffled track codes. [Follow the six comparisons](guides/six-comparisons.md) to check shaker timing, a cello response, a podcast cue, guitar texture, a loop boundary and a chorus reply. No audio is included or generated.
 
 ## Reuse or contribute
 

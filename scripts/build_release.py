@@ -27,6 +27,7 @@ def main():
         "edits.schema.json": "examples/edits.schema.json",
         "listening.json": "examples/listening.json",
         "listening.schema.json": "examples/listening.schema.json",
+        "prepare_listening.py": "examples/prepare_listening.py",
         "LICENSE": "LICENSE",
     }
     target.mkdir(parents=True)
