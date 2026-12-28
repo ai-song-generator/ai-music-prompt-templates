@@ -52,7 +52,7 @@ python3 catalog.py find --bpm 84 --voice instrumental
 
 Use `--query` for keywords in English, Chinese, Japanese or Spanish. Try `pódcast` or `podcast`. A search for `instrumental`, `纯音乐`, `ボーカルなし` or `sin voz` returns the 18 instrumental briefs. The search uses curated terms and aliases. The prompts are in English.
 
-Use English tags for `--use`, `--instrument` and `--mood`. Narrow by `--voice` or exact `--id`. The BPM filter searches an inclusive suggested range. The original tempo stays intact.
+Use English tags for `--use`, `--instrument` and `--mood`. Narrow by `--voice` or exact `--id`. The BPM filter searches an inclusive suggested range. The original tempo stays intact. If an exact ID conflicts with the tempo or voice, text output explains the mismatch on stderr. JSON output still returns an empty array.
 
 ## Copy the right fields
 

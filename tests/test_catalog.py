@@ -352,6 +352,25 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(result.returncode, status, result.stderr)
         return result.stdout
 
+    def test_exact_id_filter_diagnostics(self):
+        for key, flag, value, expected in (
+            ("jazz-podcast", "--bpm", "79", "80 to 100 BPM"),
+            ("jazz-podcast", "--bpm", "101", "80 to 100 BPM"),
+            ("jazz-podcast", "--voice", "vocal", "instrumental"),
+            ("pop", "--voice", "instrumental", "vocal"),
+        ):
+            with self.subTest(key=key, flag=flag, value=value):
+                args = ("--id", key, flag, value)
+                self.assertEqual(self.search(*args, status=1), "")
+                for detail in (key, value, expected):
+                    self.assertIn(detail, self.last_error)
+                self.assertEqual(self.search(*args, "--format", "json"), "[]\n")
+                self.assertEqual(self.last_error, "")
+        for bpm in ("80", "100"):
+            self.assertIn("88 BPM", self.search("--id", "jazz-podcast", "--bpm", bpm))
+        self.assertEqual(self.search("--id", "jaz-podcast", status=1), "")
+        self.assertIn("Try an ID on its own: jazz-podcast", self.last_error)
+
     def test_intersection_and_inclusive_tempo(self):
         for bpm in ("80", "100"):
             hits = json.loads(
