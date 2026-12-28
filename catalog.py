@@ -483,6 +483,15 @@ def no_hits(rows, edits, args):
         _, voices = query_parts(args.query)
         if len(voices) > 1 or (voices and args.voice and args.voice not in voices):
             return "Conflicting voice filters. Choose --voice vocal or --voice instrumental."
+    if args.id:
+        row = next((row for row in rows if row["id"] == args.id), None)
+        if row:
+            low, high = bounds(row)
+            voice = edits[args.id]["voice"]
+            if args.bpm is not None and not low <= args.bpm <= high:
+                return f"{args.id} accepts {low} to {high} BPM inclusive, but you requested {args.bpm} BPM."
+            if args.voice and args.voice != voice:
+                return f"{args.id} is {voice}, but you requested {args.voice}."
     if term and not (args.query or args.id or args.similar_to) and not term.isascii():
         return "No matches. Try --query with a translated keyword instead of a field filter."
     if term:
